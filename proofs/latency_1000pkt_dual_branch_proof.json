@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "sha256": "60268b8824020ea6bc0a514a4a5ed3b4bd94221b077db3697a5bc461c770748a",
+  "payload": {
+    "benchmark_id": "CAUSAL_100MS_PACKET_CPU_LATENCY_DUAL_BRANCH_1000PKT",
+    "hardware_env": {
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "logical_cpus": 2,
+      "os": "Linux 6.6.159+",
+      "python": "3.13.18",
+      "numpy": "2.4.6",
+      "scipy": "1.16.3",
+      "execution_mode": "single-process offline real-time-emulated packet loop (isolated per-branch loops; excludes hardware amp/LSL & display overhead)"
+    },
+    "etrca_implementation": "exact incremental pre-projected LOBO eTRCA (O(new samples) per 100-ms packet; verified bit-near-exact vs full-prefix eTRCA)",
+    "etrca_incremental_vs_full_max_abs_diff": 1.681e-18,
+    "n_warmup_dropped": 40,
+    "n_targets": 40,
+    "n_channels": 9,
+    "n_bands": 5,
+    "srate_hz": 250.0,
+    "etrca_incremental_preprojected": {
+      "n_packets": 1000,
+      "mean_ms": 1.4989,
+      "sd_ms": 0.5682,
+      "p50_ms": 1.2677,
+      "p95_ms": 2.5423,
+      "p99_ms": 3.4543,
+      "max_ms": 4.7668,
+      "budget_p95_ms": 100.0,
+      "passes_budget": true,
+      "headroom_factor_p95": 39.33
+    },
+    "fbcca_training_free": {
+      "n_packets": 1000,
+      "mean_ms": 5.5437,
+      "sd_ms": 0.9178,
+      "p50_ms": 5.4194,
+      "p95_ms": 7.2857,
+      "p99_ms": 8.5706,
+      "max_ms": 9.9526,
+      "budget_p95_ms": 100.0,
+      "passes_budget": true,
+      "headroom_factor_p95": 13.73
+    },
+    "legacy_single_branch_proof_sha256": "1790580696ec7089e50581df27abae46f384055ac81d24d763eb021c4b1367aa"
+  }
+}

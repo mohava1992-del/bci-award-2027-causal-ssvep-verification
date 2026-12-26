@@ -1,0 +1,187 @@
+{
+  "schema_version": "1.0",
+  "sha256": "db84826f876f98ba013984a3d6a431bae5465418f1cf50330870d81ac0423bbc",
+  "payload": {
+    "beta_causal_realism": {
+      "offline_1p5s_etrca_acc_pct": 82.1875,
+      "causal_1p5s_etrca_acc_pct": 79.303571,
+      "realism_cost_pp": 2.88
+    },
+    "beta_etrca_pareto_dominance": {
+      "dynamic_itr_bpm": 158.594904,
+      "dynamic_itr_ci95": [
+        141.373267,
+        173.833455
+      ],
+      "dynamic_acc_pct": 80.00311,
+      "dynamic_stop_s": 0.9779,
+      "dynamic_abstain_pct": 2.23,
+      "vs_fixed_0p5s": {
+        "fixed_itr": 134.936824,
+        "fixed_acc": 57.303571,
+        "itr_gain_pct": 17.53,
+        "itr_gain_bpm": 23.66,
+        "acc_gain_pp": 22.7
+      },
+      "vs_fixed_1p0s": {
+        "fixed_itr": 129.017167,
+        "fixed_acc": 72.803571,
+        "itr_gain_pct": 22.93,
+        "itr_gain_bpm": 29.58,
+        "acc_gain_pp": 7.2
+      },
+      "vs_fixed_1p5s": {
+        "fixed_itr": 109.542579,
+        "fixed_acc": 79.303571,
+        "itr_gain_pct": 44.78,
+        "itr_gain_bpm": 49.05,
+        "acc_gain_pp": 0.7
+      },
+      "adult_n65_sensitivity": {
+        "n_adults": 65,
+        "dynamic_acc_pct_bca": {
+          "n": 65,
+          "mean": 79.136592,
+          "sd": 19.476922,
+          "median": 87.2611,
+          "ci95_low": 73.759951,
+          "ci95_high": 83.276112,
+          "method": "BCa",
+          "n_boot": 10000
+        },
+        "dynamic_itr_bpm_bca": {
+          "n": 65,
+          "mean": 155.468595,
+          "sd": 70.343246,
+          "median": 165.6686,
+          "ci95_low": 137.267642,
+          "ci95_high": 171.782217,
+          "method": "BCa",
+          "n_boot": 10000
+        },
+        "vs_fixed_1p5s_wilcoxon": {
+          "n_pairs": 65,
+          "mean_delta": 47.75149538461539,
+          "median_delta": 44.429100000000005,
+          "stat": 2128.0,
+          "p_raw": 2.6439598878913496e-12
+        }
+      }
+    },
+    "beta_fbcca": {
+      "fixed_1p5s_itr": 99.287117,
+      "fixed_1p5s_acc": 74.776786,
+      "dynamic_itr": 119.075564,
+      "dynamic_acc": 80.053571,
+      "dynamic_stop_s": 1.408966
+    },
+    "mmv_ssvep_4class": {
+      "n_classes": 4,
+      "freqs_hz": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "n_subjects": 18,
+      "n_runs_parsed": 72,
+      "n_trials_total": 10076,
+      "fixed_1p5s_itr": 41.360372,
+      "dynamic_itr": 62.187133,
+      "p_raw": 3.814697265625e-06
+    },
+    "provenance_gate_audit": {
+      "total_manifest_entries": 1901,
+      "real_binaries_over_10kb": 733,
+      "classes": {
+        "A_git_annex_and_stub_binaries": {
+          "n_total": 2385,
+          "tp": 500,
+          "fp": 0,
+          "tn": 1885,
+          "fn": 0,
+          "recall_sensitivity": 1.0,
+          "false_positive_rate": 0.0
+        },
+        "B_cross_task_session_gain_scaling": {
+          "n_total": 672,
+          "tp": 303,
+          "fp": 4,
+          "tn": 365,
+          "fn": 0,
+          "recall_sensitivity": 1.0,
+          "false_positive_rate": 0.01084
+        },
+        "C_silent_sensor_detachment_0pct_nan": {
+          "n_total": 1000,
+          "tp": 500,
+          "fp": 0,
+          "tn": 500,
+          "fn": 0,
+          "recall_sensitivity": 1.0,
+          "false_positive_rate": 0.0
+        },
+        "D_channel_rate_and_nan_distortion": {
+          "n_total": 550,
+          "tp": 103,
+          "fp": 0,
+          "tn": 447,
+          "fn": 0,
+          "recall_sensitivity": 1.0,
+          "false_positive_rate": 0.0
+        },
+        "E_temporal_and_subject_cv_leakage": {
+          "n_total": 300,
+          "tp": 150,
+          "fp": 0,
+          "tn": 150,
+          "fn": 0,
+          "recall_sensitivity": 1.0,
+          "false_positive_rate": 0.0
+        }
+      },
+      "note_real_vs_synthetic": "1,556 TP combines real discovered upstream archive defects (6 named across MMV/NEMAR/MPD-DF) plus controlled fault-injection stress tests (Classes A: 500, B: 300+, C: 500, D: 100+, E: 150)."
+    },
+    "mpddf_h3": {
+      "n_subjects_total": 50,
+      "n_paired_auc_subjects": 45,
+      "eval_after_min": 10.0,
+      "within_sub_auc_0min": 0.689354,
+      "within_sub_auc_5min": 0.702602,
+      "within_sub_p_raw": 0.6439188812012162,
+      "pooled_r2_0min": 0.007058,
+      "pooled_r2_10min": 0.087125,
+      "pooled_r2_abs_gain": 0.0801,
+      "ecg_pooled_auc_delta_5min": 0.083
+    },
+    "dual_branch_latency_sha256": "60268b8824020ea6bc0a514a4a5ed3b4bd94221b077db3697a5bc461c770748a",
+    "dual_branch_latency_summary": {
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "etrca_incremental_preprojected": {
+        "n_packets": 1000,
+        "mean_ms": 1.4989,
+        "sd_ms": 0.5682,
+        "p50_ms": 1.2677,
+        "p95_ms": 2.5423,
+        "p99_ms": 3.4543,
+        "max_ms": 4.7668,
+        "budget_p95_ms": 100.0,
+        "passes_budget": true,
+        "headroom_factor_p95": 39.33
+      },
+      "fbcca_training_free": {
+        "n_packets": 1000,
+        "mean_ms": 5.5437,
+        "sd_ms": 0.9178,
+        "p50_ms": 5.4194,
+        "p95_ms": 7.2857,
+        "p99_ms": 8.5706,
+        "max_ms": 9.9526,
+        "budget_p95_ms": 100.0,
+        "passes_budget": true,
+        "headroom_factor_p95": 13.73
+      },
+      "equivalence_max_abs_diff": 1.681e-18
+    }
+  }
+}

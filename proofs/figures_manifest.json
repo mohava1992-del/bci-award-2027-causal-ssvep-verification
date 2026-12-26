@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "sha256": "39a9c50cbdefb1be9209559e3a5b04fdebffa612ed31df4add8e48309691d2e2",
+  "payload": {
+    "source_proof_sha256": {
+      "ssvep_pareto_all88.json": "048dc13fe8641c59aea3394c8ec0856e754ca9f4ad0f170ef2535a5c50fd0a89",
+      "latency_1000pkt_dual_branch_proof.json": "60268b8824020ea6bc0a514a4a5ed3b4bd94221b077db3697a5bc461c770748a",
+      "provenance_gate_benchmark.json": "4cfde9de0629b6b0327e58233501125532ce971a6f849341b4879da2dfa50a4b",
+      "all50_causal_calibration.json": "4aa8138716ab4fa46c4bf10354c2b75cd0593b0f9c7ef530f95dd5cadf1d9e6b"
+    },
+    "figures": {
+      "fig1_award_ssvep_pareto_and_latency.pdf": {
+        "size_bytes": 46178,
+        "sha256": "a7195f01bc7af694760e9df96b8d76b6239d066e1a844f133659a31cff399c1d"
+      },
+      "fig1_award_ssvep_pareto_and_latency.png": {
+        "size_bytes": 208387,
+        "sha256": "2cfcf86b4f5cd0c58e1337a21202c81ae9831cac5c84181c694c45c9ece5a8fc"
+      },
+      "fig2_award_provenance_and_autonomic.pdf": {
+        "size_bytes": 41832,
+        "sha256": "ea5e35720f940d99ffa64f30717c9b1f7e61b04fef59d701b57256501b80f697"
+      },
+      "fig2_award_provenance_and_autonomic.png": {
+        "size_bytes": 205526,
+        "sha256": "bb263c43c0a5ef2452306abf10eae903a1ed53f18f63db2339ee911d77bc6fc6"
+      }
+    }
+  }
+}

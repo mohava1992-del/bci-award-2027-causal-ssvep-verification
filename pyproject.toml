@@ -1,0 +1,21 @@
+[project]
+name = "bci-award-2027-causal-ssvep-verification"
+version = "1.0.0"
+description = "Standalone verification bundle for causal dynamic SSVEP decoding and provenance gating"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pytest",
+]
+
+[project.optional-dependencies]
+autonomic = [
+    "pandas",
+    "scikit-learn",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

@@ -1,0 +1,6050 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-18T10:25:21Z",
+  "real_binary_files_parsed_count": 70,
+  "payload": {
+    "dataset_id": "BETA",
+    "source": "NEMAR nm000129 v1.0.2 sourcedata (official versioned repository)",
+    "scope_guard": "neural SSVEP benchmark ONLY (0 peripheral channels); NOT multimodal/cardiac; non-commercial research licence; prior-SSVEP-BCI-experienced participants; ages 9-64",
+    "n_subjects": 70,
+    "n_minors_under_18": 5,
+    "n_peripheral_channels_total": 0,
+    "latency_floor_s": 0.13,
+    "stim_onset_s": 0.5,
+    "gaze_shift_s": 0.5,
+    "primary_window": "1.5s",
+    "n_boot": 10000,
+    "binary_manifest_sha256": "4d7797bbe4fb149da23e9801234cbf873b6fb363c22c27196575fb4624e9c1b9",
+    "qc_anomaly_subjects": [],
+    "aggregate": {
+      "all": {
+        "n_subjects": 70,
+        "0.5s": {
+          "cca": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 14.75,
+              "sd": 9.7607,
+              "median": 13.4375,
+              "ci95_low": 12.5446,
+              "ci95_high": 17.0627
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 15.8594,
+              "sd": 18.5453,
+              "median": 10.6498,
+              "ci95_low": 11.7748,
+              "ci95_high": 20.356
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 23.4286,
+              "sd": 13.4139,
+              "median": 22.1875,
+              "ci95_low": 20.3658,
+              "ci95_high": 26.5627
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 33.6887,
+              "sd": 31.8974,
+              "median": 26.7413,
+              "ci95_low": 26.6828,
+              "ci95_high": 41.3839
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 62.0089,
+              "sd": 23.3802,
+              "median": 68.75,
+              "ci95_low": 56.4554,
+              "ci95_high": 67.277
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 151.8471,
+              "sd": 78.5261,
+              "median": 166.46,
+              "ci95_low": 133.2672,
+              "ci95_high": 169.7668
+            }
+          }
+        },
+        "1.0s": {
+          "cca": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 40.3929,
+              "sd": 22.6508,
+              "median": 39.6875,
+              "ci95_low": 35.125,
+              "ci95_high": 45.6518
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 54.4792,
+              "sd": 43.951,
+              "median": 46.6042,
+              "ci95_low": 44.4106,
+              "ci95_high": 64.7917
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 56.6071,
+              "sd": 22.1433,
+              "median": 59.0625,
+              "ci95_low": 51.4016,
+              "ci95_high": 61.6875
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 87.8034,
+              "sd": 49.407,
+              "median": 87.311,
+              "ci95_low": 76.2212,
+              "ci95_high": 99.2541
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 76.4196,
+              "sd": 20.7627,
+              "median": 83.75,
+              "ci95_low": 71.3658,
+              "ci95_high": 81.0625
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 138.0942,
+              "sd": 52.8256,
+              "median": 152.9117,
+              "ci95_low": 125.3094,
+              "ci95_high": 150.0068
+            }
+          }
+        },
+        "1.5s": {
+          "cca": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 58.4464,
+              "sd": 25.7683,
+              "median": 63.4375,
+              "ci95_low": 52.3391,
+              "ci95_high": 64.3129
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 70.8461,
+              "sd": 43.9524,
+              "median": 73.2669,
+              "ci95_low": 60.5367,
+              "ci95_high": 81.0455
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 74.1964,
+              "sd": 19.7333,
+              "median": 81.25,
+              "ci95_low": 69.4286,
+              "ci95_high": 78.6161
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 98.4222,
+              "sd": 37.9241,
+              "median": 109.0466,
+              "ci95_low": 89.3589,
+              "ci95_high": 106.9947
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 82.1875,
+              "sd": 17.2589,
+              "median": 89.0625,
+              "ci95_low": 77.9911,
+              "ci95_high": 85.9734
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 115.0755,
+              "sd": 35.0197,
+              "median": 127.3765,
+              "ci95_low": 106.7122,
+              "ci95_high": 122.8048
+            }
+          }
+        },
+        "2.0s": {
+          "cca": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 68.5804,
+              "sd": 24.111,
+              "median": 73.75,
+              "ci95_low": 62.8304,
+              "ci95_high": 74.0268
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 71.2583,
+              "sd": 35.6005,
+              "median": 74.4963,
+              "ci95_low": 62.8857,
+              "ci95_high": 79.3416
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 81.5625,
+              "sd": 15.9418,
+              "median": 86.5625,
+              "ci95_low": 77.75,
+              "ci95_high": 85.125
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 90.5926,
+              "sd": 26.5698,
+              "median": 97.0187,
+              "ci95_low": 84.2011,
+              "ci95_high": 96.585
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 70,
+              "mean": 86.1786,
+              "sd": 14.6284,
+              "median": 92.1875,
+              "ci95_low": 82.6158,
+              "ci95_high": 89.4018
+            },
+            "itr_bpm": {
+              "n": 70,
+              "mean": 98.908,
+              "sd": 24.9034,
+              "median": 108.3256,
+              "ci95_low": 92.9001,
+              "ci95_high": 104.4111
+            }
+          }
+        }
+      },
+      "adult_only": {
+        "n_subjects": 65,
+        "0.5s": {
+          "cca": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 14.4038,
+              "sd": 9.8966,
+              "median": 13.125,
+              "ci95_low": 12.1154,
+              "ci95_high": 16.8462
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 15.3908,
+              "sd": 18.8707,
+              "median": 10.1627,
+              "ci95_low": 11.149,
+              "ci95_high": 20.203
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 22.8558,
+              "sd": 13.2932,
+              "median": 21.875,
+              "ci95_low": 19.7788,
+              "ci95_high": 26.1058
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 32.4211,
+              "sd": 31.6893,
+              "median": 26.0897,
+              "ci95_low": 25.3701,
+              "ci95_high": 40.5064
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 61.0962,
+              "sd": 23.6545,
+              "median": 68.125,
+              "ci95_low": 55.3269,
+              "ci95_high": 66.5964
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 148.7595,
+              "sd": 78.9247,
+              "median": 164.0514,
+              "ci95_low": 129.6077,
+              "ci95_high": 167.2846
+            }
+          }
+        },
+        "1.0s": {
+          "cca": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 39.5,
+              "sd": 23.1018,
+              "median": 38.125,
+              "ci95_low": 34.0382,
+              "ci95_high": 45.0195
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 53.0802,
+              "sd": 44.877,
+              "median": 43.7066,
+              "ci95_low": 42.5773,
+              "ci95_high": 64.0342
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 55.5962,
+              "sd": 22.4941,
+              "median": 56.875,
+              "ci95_low": 50.1344,
+              "ci95_high": 60.8365
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 85.7177,
+              "sd": 50.2053,
+              "median": 82.2512,
+              "ci95_low": 73.702,
+              "ci95_high": 97.7037
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 75.5096,
+              "sd": 21.176,
+              "median": 83.75,
+              "ci95_low": 70.3171,
+              "ci95_high": 80.3846
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 135.736,
+              "sd": 53.691,
+              "median": 152.9117,
+              "ci95_low": 122.6345,
+              "ci95_high": 148.2436
+            }
+          }
+        },
+        "1.5s": {
+          "cca": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 57.5096,
+              "sd": 26.3758,
+              "median": 62.5,
+              "ci95_low": 51.0478,
+              "ci95_high": 63.7885
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 69.5248,
+              "sd": 44.9917,
+              "median": 71.564,
+              "ci95_low": 58.6695,
+              "ci95_high": 80.415
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 73.1635,
+              "sd": 20.0003,
+              "median": 78.75,
+              "ci95_low": 68.1731,
+              "ci95_high": 77.7596
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 96.3887,
+              "sd": 38.3106,
+              "median": 103.5764,
+              "ci95_low": 86.8803,
+              "ci95_high": 105.2292
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 81.4327,
+              "sd": 17.6136,
+              "median": 88.125,
+              "ci95_low": 77.0865,
+              "ci95_high": 85.5
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 113.4704,
+              "sd": 35.5936,
+              "median": 125.0559,
+              "ci95_low": 104.8424,
+              "ci95_high": 121.7377
+            }
+          }
+        },
+        "2.0s": {
+          "cca": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 67.6058,
+              "sd": 24.6381,
+              "median": 73.75,
+              "ci95_low": 61.5286,
+              "ci95_high": 73.3947
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 69.9501,
+              "sd": 36.3419,
+              "median": 74.4963,
+              "ci95_low": 61.0384,
+              "ci95_high": 78.6064
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 80.8462,
+              "sd": 16.2682,
+              "median": 85.625,
+              "ci95_low": 76.75,
+              "ci95_high": 84.5769
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 89.4003,
+              "sd": 27.067,
+              "median": 95.2362,
+              "ci95_low": 82.6424,
+              "ci95_high": 95.6879
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 65,
+              "mean": 85.6442,
+              "sd": 14.987,
+              "median": 91.875,
+              "ci95_low": 81.9038,
+              "ci95_high": 89.0579
+            },
+            "itr_bpm": {
+              "n": 65,
+              "mean": 97.9754,
+              "sd": 25.4361,
+              "median": 107.6621,
+              "ci95_low": 91.6204,
+              "ci95_high": 103.812
+            }
+          }
+        }
+      },
+      "S1_S15_2s": {
+        "n_subjects": 15,
+        "0.5s": {
+          "cca": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 16.9167,
+              "sd": 9.1046,
+              "median": 19.375,
+              "ci95_low": 12.5833,
+              "ci95_high": 21.4167
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 19.0493,
+              "sd": 15.9286,
+              "median": 21.0793,
+              "ci95_low": 11.6094,
+              "ci95_high": 27.0727
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 26.9167,
+              "sd": 12.9656,
+              "median": 24.375,
+              "ci95_low": 20.625,
+              "ci95_high": 33.2917
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 40.9101,
+              "sd": 28.7204,
+              "median": 31.4173,
+              "ci95_low": 27.369,
+              "ci95_high": 55.3917
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 71.0,
+              "sd": 19.8386,
+              "median": 72.5,
+              "ci95_low": 60.7073,
+              "ci95_high": 79.9583
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 182.979,
+              "sd": 71.2821,
+              "median": 181.1937,
+              "ci95_low": 147.1051,
+              "ci95_high": 216.7809
+            }
+          }
+        },
+        "1.0s": {
+          "cca": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 45.0,
+              "sd": 21.4265,
+              "median": 53.125,
+              "ci95_low": 34.5,
+              "ci95_high": 55.125
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 62.3149,
+              "sd": 40.741,
+              "median": 73.8886,
+              "ci95_low": 42.6789,
+              "ci95_high": 82.0138
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 62.0833,
+              "sd": 19.5665,
+              "median": 70.625,
+              "ci95_low": 52.124,
+              "ci95_high": 71.0427
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 98.8968,
+              "sd": 42.8172,
+              "median": 115.833,
+              "ci95_low": 77.4242,
+              "ci95_high": 119.014
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 83.875,
+              "sd": 16.6221,
+              "median": 88.75,
+              "ci95_low": 74.9583,
+              "ci95_high": 90.875
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 158.0135,
+              "sd": 44.5733,
+              "median": 168.7964,
+              "ci95_low": 134.8025,
+              "ci95_high": 177.575
+            }
+          }
+        },
+        "1.5s": {
+          "cca": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 62.625,
+              "sd": 23.3844,
+              "median": 64.375,
+              "ci95_low": 50.7917,
+              "ci95_high": 73.5833
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 76.7978,
+              "sd": 40.4686,
+              "median": 74.9843,
+              "ci95_low": 56.8117,
+              "ci95_high": 96.0968
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 78.4583,
+              "sd": 16.3063,
+              "median": 84.375,
+              "ci95_low": 69.7083,
+              "ci95_high": 85.5417
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 105.8351,
+              "sd": 31.0877,
+              "median": 116.1246,
+              "ci95_low": 89.6454,
+              "ci95_high": 119.8107
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 87.7083,
+              "sd": 13.2449,
+              "median": 91.875,
+              "ci95_low": 80.6656,
+              "ci95_high": 93.3333
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 126.7142,
+              "sd": 28.5738,
+              "median": 134.5776,
+              "ci95_low": 111.7073,
+              "ci95_high": 139.1537
+            }
+          }
+        },
+        "2.0s": {
+          "cca": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 73.2083,
+              "sd": 19.5197,
+              "median": 73.75,
+              "ci95_low": 63.2083,
+              "ci95_high": 82.25
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 76.7953,
+              "sd": 29.9378,
+              "median": 74.4963,
+              "ci95_low": 61.7259,
+              "ci95_high": 90.8532
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 84.4167,
+              "sd": 13.364,
+              "median": 86.875,
+              "ci95_low": 77.1667,
+              "ci95_high": 90.0
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 94.8862,
+              "sd": 22.0991,
+              "median": 97.6167,
+              "ci95_low": 83.2579,
+              "ci95_high": 104.623
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 15,
+              "mean": 90.5417,
+              "sd": 10.4098,
+              "median": 94.375,
+              "ci95_low": 85.0,
+              "ci95_high": 94.9583
+            },
+            "itr_bpm": {
+              "n": 15,
+              "mean": 106.5248,
+              "sd": 19.1704,
+              "median": 113.094,
+              "ci95_low": 96.4425,
+              "ci95_high": 114.8144
+            }
+          }
+        }
+      },
+      "S16_S70_3s": {
+        "n_subjects": 55,
+        "0.5s": {
+          "cca": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 14.1591,
+              "sd": 9.929,
+              "median": 11.875,
+              "ci95_low": 11.6818,
+              "ci95_high": 16.8636
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 14.9894,
+              "sd": 19.2376,
+              "median": 8.3046,
+              "ci95_low": 10.3475,
+              "ci95_high": 20.3282
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 22.4773,
+              "sd": 13.4919,
+              "median": 20.625,
+              "ci95_low": 19.0793,
+              "ci95_high": 26.1364
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 31.7192,
+              "sd": 32.6769,
+              "median": 23.5432,
+              "ci95_low": 23.8525,
+              "ci95_high": 40.9157
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 59.5568,
+              "sd": 23.8299,
+              "median": 67.5,
+              "ci95_low": 53.2841,
+              "ci95_high": 65.6023
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 143.3566,
+              "sd": 78.8622,
+              "median": 161.6662,
+              "ci95_low": 122.843,
+              "ci95_high": 163.6277
+            }
+          }
+        },
+        "1.0s": {
+          "cca": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 39.1364,
+              "sd": 23.0009,
+              "median": 38.75,
+              "ci95_low": 33.2841,
+              "ci95_high": 45.2386
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 52.3422,
+              "sd": 44.9026,
+              "median": 44.8581,
+              "ci95_low": 41.047,
+              "ci95_high": 64.259
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 55.1136,
+              "sd": 22.7303,
+              "median": 56.875,
+              "ci95_low": 49.2611,
+              "ci95_high": 61.0227
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 84.7779,
+              "sd": 50.9933,
+              "median": 82.2512,
+              "ci95_low": 71.843,
+              "ci95_high": 98.2687
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 74.3864,
+              "sd": 21.4373,
+              "median": 82.5,
+              "ci95_low": 68.7273,
+              "ci95_high": 79.7503
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 132.6617,
+              "sd": 53.9474,
+              "median": 149.1187,
+              "ci95_low": 118.6324,
+              "ci95_high": 146.2985
+            }
+          }
+        },
+        "1.5s": {
+          "cca": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 57.3068,
+              "sd": 26.467,
+              "median": 62.5,
+              "ci95_low": 50.4205,
+              "ci95_high": 64.2386
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 69.2229,
+              "sd": 45.0701,
+              "median": 71.564,
+              "ci95_low": 57.6995,
+              "ci95_high": 80.9811
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 73.0341,
+              "sd": 20.5478,
+              "median": 78.75,
+              "ci95_low": 67.5568,
+              "ci95_high": 78.25
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 96.4005,
+              "sd": 39.595,
+              "median": 103.5764,
+              "ci95_low": 85.9884,
+              "ci95_high": 106.5559
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 80.6818,
+              "sd": 18.0098,
+              "median": 88.125,
+              "ci95_low": 75.8858,
+              "ci95_high": 85.1026
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 111.9012,
+              "sd": 36.159,
+              "median": 125.0559,
+              "ci95_low": 102.3332,
+              "ci95_high": 120.8862
+            }
+          }
+        },
+        "2.0s": {
+          "cca": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 67.3182,
+              "sd": 25.2283,
+              "median": 73.75,
+              "ci95_low": 60.6929,
+              "ci95_high": 73.8185
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 69.7482,
+              "sd": 37.0977,
+              "median": 74.4963,
+              "ci95_low": 60.1484,
+              "ci95_high": 79.4008
+            }
+          },
+          "fbcca": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 80.7841,
+              "sd": 16.5998,
+              "median": 86.25,
+              "ci95_low": 76.352,
+              "ci95_high": 84.9548
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 89.4217,
+              "sd": 27.7295,
+              "median": 96.4208,
+              "ci95_low": 82.0487,
+              "ci95_high": 96.455
+            }
+          },
+          "etrca_lobo": {
+            "acc_pct": {
+              "n": 55,
+              "mean": 84.9886,
+              "sd": 15.4469,
+              "median": 91.875,
+              "ci95_low": 80.8406,
+              "ci95_high": 88.75
+            },
+            "itr_bpm": {
+              "n": 55,
+              "mean": 96.8307,
+              "sd": 26.0127,
+              "median": 107.6621,
+              "ci95_low": 89.8422,
+              "ci95_high": 103.1625
+            }
+          }
+        }
+      },
+      "paired_etrca_minus_fbcca_1p5s": {
+        "n_pairs": 70,
+        "mean_diff_acc_pct": 7.9911,
+        "wilcoxon_stat": 226.0,
+        "wilcoxon_p": 1.915506086344822e-08
+      }
+    },
+    "per_subject": [
+      {
+        "sub_idx": 1,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 26.5,
+        "age_tsv": 26.0,
+        "size_bytes": 59743081,
+        "sha256": "9490bac3dc69b6a71befb10f9566c956c8508f4a3a25518778b6e4901b6435f1",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 8.0178,
+        "suppl_narrow_snr_db": 4.6712,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 7.6665,
+          "max_abs_uv": 566.194
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 20.0,
+            "fbcca": 36.875,
+            "etrca_lobo": 90.625
+          },
+          "1.0s": {
+            "cca": 72.5,
+            "fbcca": 78.125,
+            "etrca_lobo": 97.5
+          },
+          "1.5s": {
+            "cca": 89.375,
+            "fbcca": 86.25,
+            "etrca_lobo": 96.25
+          },
+          "2.0s": {
+            "cca": 90.625,
+            "fbcca": 88.125,
+            "etrca_lobo": 96.875
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 22.3007,
+            "fbcca": 62.1486,
+            "etrca_lobo": 262.6534
+          },
+          "1.0s": {
+            "cca": 120.7958,
+            "fbcca": 136.3147,
+            "etrca_lobo": 200.8453
+          },
+          "1.5s": {
+            "cca": 128.1556,
+            "fbcca": 120.5259,
+            "etrca_lobo": 146.7905
+          },
+          "2.0s": {
+            "cca": 105.0614,
+            "fbcca": 100.0447,
+            "etrca_lobo": 118.9473
+          }
+        }
+      },
+      {
+        "sub_idx": 2,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": true,
+        "age_mat": 17.416666666666664,
+        "age_tsv": 17.0,
+        "size_bytes": 59741526,
+        "sha256": "19518a48e8de326977671ae8412cae495a012c55b2557ba2a73a5690dc9561d5",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.4936,
+        "suppl_narrow_snr_db": 2.637,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.7049,
+          "max_abs_uv": 123.1795
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 29.375,
+            "fbcca": 48.75,
+            "etrca_lobo": 92.5
+          },
+          "1.0s": {
+            "cca": 56.875,
+            "fbcca": 78.125,
+            "etrca_lobo": 97.5
+          },
+          "1.5s": {
+            "cca": 64.375,
+            "fbcca": 91.25,
+            "etrca_lobo": 98.75
+          },
+          "2.0s": {
+            "cca": 71.25,
+            "fbcca": 88.75,
+            "etrca_lobo": 98.75
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 42.9358,
+            "fbcca": 96.8166,
+            "etrca_lobo": 272.4727
+          },
+          "1.0s": {
+            "cca": 82.2512,
+            "fbcca": 136.3147,
+            "etrca_lobo": 200.8453
+          },
+          "1.5s": {
+            "cca": 74.9843,
+            "fbcca": 132.9416,
+            "etrca_lobo": 154.7675
+          },
+          "2.0s": {
+            "cca": 70.4857,
+            "fbcca": 101.2778,
+            "etrca_lobo": 123.814
+          }
+        }
+      },
+      {
+        "sub_idx": 3,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 27.833333333333332,
+        "age_tsv": 28.0,
+        "size_bytes": 59754603,
+        "sha256": "b35d0bd35156f31e2da76e0969e452fdb4799a7c54f589f1eea0b94a836212b4",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 10.1015,
+        "suppl_narrow_snr_db": 5.7394,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.5868,
+          "max_abs_uv": 130.2353
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 31.25,
+            "fbcca": 38.125,
+            "etrca_lobo": 76.875
+          },
+          "1.0s": {
+            "cca": 73.75,
+            "fbcca": 81.25,
+            "etrca_lobo": 88.75
+          },
+          "1.5s": {
+            "cca": 91.875,
+            "fbcca": 91.875,
+            "etrca_lobo": 91.875
+          },
+          "2.0s": {
+            "cca": 96.25,
+            "fbcca": 96.875,
+            "etrca_lobo": 94.375
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 47.5306,
+            "fbcca": 65.5599,
+            "etrca_lobo": 199.1697
+          },
+          "1.0s": {
+            "cca": 124.1606,
+            "fbcca": 145.3881,
+            "etrca_lobo": 168.7964
+          },
+          "1.5s": {
+            "cca": 134.5776,
+            "fbcca": 134.5776,
+            "etrca_lobo": 134.5776
+          },
+          "2.0s": {
+            "cca": 117.4324,
+            "fbcca": 118.9473,
+            "etrca_lobo": 113.094
+          }
+        }
+      },
+      {
+        "sub_idx": 4,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 35.5,
+        "age_tsv": 36.0,
+        "size_bytes": 59719937,
+        "sha256": "c7c48668ffefff6bb2737e77b5a767c6550b871d447ebc97f13fc37b059a5ec1",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.6664,
+        "suppl_narrow_snr_db": 1.8089,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.4561,
+          "max_abs_uv": 559.0254
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 11.25,
+            "fbcca": 16.25,
+            "etrca_lobo": 72.5
+          },
+          "1.0s": {
+            "cca": 33.125,
+            "fbcca": 52.5,
+            "etrca_lobo": 91.25
+          },
+          "1.5s": {
+            "cca": 48.125,
+            "fbcca": 73.75,
+            "etrca_lobo": 93.75
+          },
+          "2.0s": {
+            "cca": 70.625,
+            "fbcca": 82.5,
+            "etrca_lobo": 94.375
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 7.4234,
+            "fbcca": 15.3088,
+            "etrca_lobo": 181.1937
+          },
+          "1.0s": {
+            "cca": 34.8447,
+            "fbcca": 72.5266,
+            "etrca_lobo": 177.2554
+          },
+          "1.5s": {
+            "cca": 47.4342,
+            "fbcca": 93.1204,
+            "etrca_lobo": 139.629
+          },
+          "2.0s": {
+            "cca": 69.4998,
+            "fbcca": 89.4712,
+            "etrca_lobo": 113.094
+          }
+        }
+      },
+      {
+        "sub_idx": 5,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 26.416666666666664,
+        "age_tsv": 26.0,
+        "size_bytes": 59720932,
+        "sha256": "2d93bcd78b59d2f27c9421648282371199623f446f3bcb0f44d2e7cac7707e22",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 2.3697,
+        "suppl_narrow_snr_db": 0.8428,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.7278,
+          "max_abs_uv": 145.9442
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 6.875,
+            "fbcca": 20.0,
+            "etrca_lobo": 85.625
+          },
+          "1.0s": {
+            "cca": 18.125,
+            "fbcca": 66.875,
+            "etrca_lobo": 94.375
+          },
+          "1.5s": {
+            "cca": 35.625,
+            "fbcca": 93.75,
+            "etrca_lobo": 95.0
+          },
+          "2.0s": {
+            "cca": 58.75,
+            "fbcca": 96.25,
+            "etrca_lobo": 96.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 2.3193,
+            "fbcca": 22.3007,
+            "etrca_lobo": 238.0905
+          },
+          "1.0s": {
+            "cca": 12.468,
+            "fbcca": 106.1976,
+            "etrca_lobo": 188.49
+          },
+          "1.5s": {
+            "cca": 29.3977,
+            "fbcca": 139.629,
+            "etrca_lobo": 143.1378
+          },
+          "2.0s": {
+            "cca": 51.9337,
+            "fbcca": 117.4324,
+            "etrca_lobo": 117.4324
+          }
+        }
+      },
+      {
+        "sub_idx": 6,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 23.0,
+        "age_tsv": 23.0,
+        "size_bytes": 59785759,
+        "sha256": "1581965e317232b5192cfeff7235f8a642af87564e2dc18453cc25ae9b872c09",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.6012,
+        "suppl_narrow_snr_db": 2.5991,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.0091,
+          "max_abs_uv": 122.9172
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 13.125,
+            "fbcca": 14.375,
+            "etrca_lobo": 67.5
+          },
+          "1.0s": {
+            "cca": 43.75,
+            "fbcca": 45.0,
+            "etrca_lobo": 80.0
+          },
+          "1.5s": {
+            "cca": 63.75,
+            "fbcca": 74.375,
+            "etrca_lobo": 81.875
+          },
+          "2.0s": {
+            "cca": 73.75,
+            "fbcca": 81.25,
+            "etrca_lobo": 83.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 10.1627,
+            "fbcca": 12.1396,
+            "etrca_lobo": 161.6662
+          },
+          "1.0s": {
+            "cca": 54.4076,
+            "fbcca": 56.8873,
+            "etrca_lobo": 141.7168
+          },
+          "1.5s": {
+            "cca": 73.8369,
+            "fbcca": 94.3953,
+            "etrca_lobo": 110.4343
+          },
+          "2.0s": {
+            "cca": 74.4963,
+            "fbcca": 87.2329,
+            "etrca_lobo": 90.6043
+          }
+        }
+      },
+      {
+        "sub_idx": 7,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 22.5,
+        "age_tsv": 22.0,
+        "size_bytes": 59714455,
+        "sha256": "7bce8a65c4a39842048a16ef39754b01a32c8fd6685c5f4c12a4a31bbd4b5ffe",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.0917,
+        "suppl_narrow_snr_db": 1.7276,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.4498,
+          "max_abs_uv": 111.4674
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 6.875,
+            "fbcca": 23.75,
+            "etrca_lobo": 71.875
+          },
+          "1.0s": {
+            "cca": 20.0,
+            "fbcca": 53.125,
+            "etrca_lobo": 83.75
+          },
+          "1.5s": {
+            "cca": 33.75,
+            "fbcca": 69.375,
+            "etrca_lobo": 90.625
+          },
+          "2.0s": {
+            "cca": 44.375,
+            "fbcca": 85.625,
+            "etrca_lobo": 93.75
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 2.3193,
+            "fbcca": 30.057,
+            "etrca_lobo": 178.6956
+          },
+          "1.0s": {
+            "cca": 14.8671,
+            "fbcca": 73.8886,
+            "etrca_lobo": 152.9117
+          },
+          "1.5s": {
+            "cca": 26.9383,
+            "fbcca": 84.4343,
+            "etrca_lobo": 131.3267
+          },
+          "2.0s": {
+            "cca": 33.3857,
+            "fbcca": 95.2362,
+            "etrca_lobo": 111.7032
+          }
+        }
+      },
+      {
+        "sub_idx": 8,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 28.0,
+        "age_tsv": 28.0,
+        "size_bytes": 59766588,
+        "sha256": "57b3b6febf59eed7db54d42a2872377e48d0f2a32b0cbda7e84d3aea5e8dde3d",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 6.0094,
+        "suppl_narrow_snr_db": 3.708,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 6346,
+          "global_std_uv": 54.5768,
+          "max_abs_uv": 1920.289
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 5.0,
+            "fbcca": 6.25,
+            "etrca_lobo": 54.375
+          },
+          "1.0s": {
+            "cca": 19.375,
+            "fbcca": 35.625,
+            "etrca_lobo": 78.125
+          },
+          "1.5s": {
+            "cca": 41.875,
+            "fbcca": 66.875,
+            "etrca_lobo": 86.25
+          },
+          "2.0s": {
+            "cca": 53.75,
+            "fbcca": 80.625,
+            "etrca_lobo": 91.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.8639,
+            "fbcca": 1.7744,
+            "etrca_lobo": 114.9596
+          },
+          "1.0s": {
+            "cca": 14.0529,
+            "fbcca": 39.197,
+            "etrca_lobo": 136.3147
+          },
+          "1.5s": {
+            "cca": 38.0676,
+            "fbcca": 79.6482,
+            "etrca_lobo": 120.5259
+          },
+          "2.0s": {
+            "cca": 45.1558,
+            "fbcca": 86.1271,
+            "etrca_lobo": 106.3533
+          }
+        }
+      },
+      {
+        "sub_idx": 9,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 21.333333333333332,
+        "age_tsv": 21.0,
+        "size_bytes": 59771770,
+        "sha256": "4717496f0f5cacc77960d684877be1036ab6e05d17b67906568655231f7e3347",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 8.2667,
+        "suppl_narrow_snr_db": 4.6722,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 79324,
+          "global_std_uv": 130.2017,
+          "max_abs_uv": 1770.1547
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 28.125,
+            "fbcca": 41.25,
+            "etrca_lobo": 93.75
+          },
+          "1.0s": {
+            "cca": 65.625,
+            "fbcca": 80.0,
+            "etrca_lobo": 96.875
+          },
+          "1.5s": {
+            "cca": 83.75,
+            "fbcca": 85.625,
+            "etrca_lobo": 97.5
+          },
+          "2.0s": {
+            "cca": 88.125,
+            "fbcca": 85.625,
+            "etrca_lobo": 98.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 39.9538,
+            "fbcca": 74.3376,
+            "etrca_lobo": 279.258
+          },
+          "1.0s": {
+            "cca": 103.0684,
+            "fbcca": 141.7168,
+            "etrca_lobo": 198.2455
+          },
+          "1.5s": {
+            "cca": 114.6838,
+            "fbcca": 119.0453,
+            "etrca_lobo": 150.634
+          },
+          "2.0s": {
+            "cca": 100.0447,
+            "fbcca": 95.2362,
+            "etrca_lobo": 122.1231
+          }
+        }
+      },
+      {
+        "sub_idx": 10,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 20.083333333333332,
+        "age_tsv": 20.0,
+        "size_bytes": 59701898,
+        "sha256": "bfe062c026b4bbb1838c490581d348692963807fe2a3c550df95139b1cc9aba1",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 8.1477,
+        "suppl_narrow_snr_db": 4.0764,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 79348,
+          "global_std_uv": 171.5519,
+          "max_abs_uv": 1987.7344
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 13.125,
+            "fbcca": 23.75,
+            "etrca_lobo": 45.625
+          },
+          "1.0s": {
+            "cca": 38.125,
+            "fbcca": 50.0,
+            "etrca_lobo": 61.875
+          },
+          "1.5s": {
+            "cca": 60.0,
+            "fbcca": 65.625,
+            "etrca_lobo": 66.25
+          },
+          "2.0s": {
+            "cca": 70.0,
+            "fbcca": 71.875,
+            "etrca_lobo": 73.75
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 10.1627,
+            "fbcca": 30.057,
+            "etrca_lobo": 87.2112
+          },
+          "1.0s": {
+            "cca": 43.7066,
+            "fbcca": 67.1691,
+            "etrca_lobo": 93.9179
+          },
+          "1.5s": {
+            "cca": 67.1045,
+            "fbcca": 77.3013,
+            "etrca_lobo": 78.471
+          },
+          "2.0s": {
+            "cca": 68.5204,
+            "fbcca": 71.4782,
+            "etrca_lobo": 74.4963
+          }
+        }
+      },
+      {
+        "sub_idx": 11,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 24.583333333333332,
+        "age_tsv": 25.0,
+        "size_bytes": 59745104,
+        "sha256": "2f25423e0b9abda95e389f56ebd9b6592010ddd38ae94569b474f0e1b43099e9",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 0.9689,
+        "suppl_narrow_snr_db": -0.4071,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 14,
+          "global_std_uv": 5.4748,
+          "max_abs_uv": 1248.6554
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 3.75,
+            "fbcca": 5.625,
+            "etrca_lobo": 18.75
+          },
+          "1.0s": {
+            "cca": 6.875,
+            "fbcca": 15.0,
+            "etrca_lobo": 35.0
+          },
+          "1.5s": {
+            "cca": 14.375,
+            "fbcca": 30.625,
+            "etrca_lobo": 50.0
+          },
+          "2.0s": {
+            "cca": 29.375,
+            "fbcca": 43.125,
+            "etrca_lobo": 61.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.2411,
+            "fbcca": 1.2873,
+            "etrca_lobo": 19.8796
+          },
+          "1.0s": {
+            "cca": 1.5462,
+            "fbcca": 8.7798,
+            "etrca_lobo": 38.0939
+          },
+          "1.5s": {
+            "cca": 6.0698,
+            "fbcca": 22.9915,
+            "etrca_lobo": 50.3768
+          },
+          "2.0s": {
+            "cca": 17.1743,
+            "fbcca": 31.9089,
+            "etrca_lobo": 55.456
+          }
+        }
+      },
+      {
+        "sub_idx": 12,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 22.5,
+        "age_tsv": 22.0,
+        "size_bytes": 59764324,
+        "sha256": "ecf199e2a7c23845e424b9c6c805a48eb5b0c53e2dd0c21753884be069d93b3e",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.7884,
+        "suppl_narrow_snr_db": 2.2444,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 41122,
+          "global_std_uv": 113.7352,
+          "max_abs_uv": 1749.5334
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 20.0,
+            "fbcca": 37.5,
+            "etrca_lobo": 76.875
+          },
+          "1.0s": {
+            "cca": 64.375,
+            "fbcca": 79.375,
+            "etrca_lobo": 94.375
+          },
+          "1.5s": {
+            "cca": 86.875,
+            "fbcca": 91.875,
+            "etrca_lobo": 96.25
+          },
+          "2.0s": {
+            "cca": 92.5,
+            "fbcca": 98.125,
+            "etrca_lobo": 98.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 22.3007,
+            "fbcca": 63.8471,
+            "etrca_lobo": 199.1697
+          },
+          "1.0s": {
+            "cca": 99.9791,
+            "fbcca": 139.9024,
+            "etrca_lobo": 188.49
+          },
+          "1.5s": {
+            "cca": 122.0209,
+            "fbcca": 134.5776,
+            "etrca_lobo": 146.7905
+          },
+          "2.0s": {
+            "cca": 108.9891,
+            "fbcca": 122.1231,
+            "etrca_lobo": 122.1231
+          }
+        }
+      },
+      {
+        "sub_idx": 13,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 24.916666666666664,
+        "age_tsv": 25.0,
+        "size_bytes": 59721955,
+        "sha256": "deef261867d8bf46178d074172040202552baf3e157c0f82a6765a834b03d96f",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 5.3679,
+        "suppl_narrow_snr_db": 2.0366,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 502,
+          "global_std_uv": 12.5403,
+          "max_abs_uv": 1320.8222
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 19.375,
+            "fbcca": 30.0,
+            "etrca_lobo": 82.5
+          },
+          "1.0s": {
+            "cca": 53.125,
+            "fbcca": 71.25,
+            "etrca_lobo": 91.875
+          },
+          "1.5s": {
+            "cca": 76.875,
+            "fbcca": 84.375,
+            "etrca_lobo": 93.75
+          },
+          "2.0s": {
+            "cca": 86.875,
+            "fbcca": 86.875,
+            "etrca_lobo": 95.0
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 21.0793,
+            "fbcca": 44.4513,
+            "etrca_lobo": 223.678
+          },
+          "1.0s": {
+            "cca": 73.8886,
+            "fbcca": 117.4762,
+            "etrca_lobo": 179.4368
+          },
+          "1.5s": {
+            "cca": 99.5848,
+            "fbcca": 116.1246,
+            "etrca_lobo": 139.629
+          },
+          "2.0s": {
+            "cca": 97.6167,
+            "fbcca": 97.6167,
+            "etrca_lobo": 114.5103
+          }
+        }
+      },
+      {
+        "sub_idx": 14,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 23.5,
+        "age_tsv": 24.0,
+        "size_bytes": 59768200,
+        "sha256": "37d47733f3aab5df0d95bda65542bfeb7f91deb22e70ee5742843d0889e4ed59",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 5.0086,
+        "suppl_narrow_snr_db": 3.0614,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 8319,
+          "global_std_uv": 63.3134,
+          "max_abs_uv": 1784.554
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 21.875,
+            "fbcca": 24.375,
+            "etrca_lobo": 72.5
+          },
+          "1.0s": {
+            "cca": 55.625,
+            "fbcca": 70.625,
+            "etrca_lobo": 88.125
+          },
+          "1.5s": {
+            "cca": 78.125,
+            "fbcca": 83.75,
+            "etrca_lobo": 91.875
+          },
+          "2.0s": {
+            "cca": 90.0,
+            "fbcca": 87.5,
+            "etrca_lobo": 93.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 26.0897,
+            "fbcca": 31.4173,
+            "etrca_lobo": 181.1937
+          },
+          "1.0s": {
+            "cca": 79.4272,
+            "fbcca": 115.833,
+            "etrca_lobo": 166.7412
+          },
+          "1.5s": {
+            "cca": 102.236,
+            "fbcca": 114.6838,
+            "etrca_lobo": 134.5776
+          },
+          "2.0s": {
+            "cca": 103.7854,
+            "fbcca": 98.8245,
+            "etrca_lobo": 110.3356
+          }
+        }
+      },
+      {
+        "sub_idx": 15,
+        "protocol_group": "S1_S15_2s",
+        "is_minor_under_18": false,
+        "age_mat": 24.25,
+        "age_tsv": 24.0,
+        "size_bytes": 59771883,
+        "sha256": "ab15640f4a59c3be90be0b0c72af40bf8ae8d2eab751ad5ec72dbae8fa690559",
+        "eeg_shape": [
+          64,
+          750,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.8746,
+        "suppl_narrow_snr_db": 4.0729,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 6.5803,
+          "max_abs_uv": 803.5662
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 23.75,
+            "fbcca": 36.875,
+            "etrca_lobo": 63.125
+          },
+          "1.0s": {
+            "cca": 53.75,
+            "fbcca": 74.375,
+            "etrca_lobo": 78.75
+          },
+          "1.5s": {
+            "cca": 70.625,
+            "fbcca": 87.5,
+            "etrca_lobo": 85.625
+          },
+          "2.0s": {
+            "cca": 81.875,
+            "fbcca": 93.125,
+            "etrca_lobo": 90.0
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 30.057,
+            "fbcca": 62.1486,
+            "etrca_lobo": 145.3937
+          },
+          "1.0s": {
+            "cca": 75.2596,
+            "fbcca": 125.8604,
+            "etrca_lobo": 138.1018
+          },
+          "1.5s": {
+            "cca": 86.8747,
+            "fbcca": 123.5307,
+            "etrca_lobo": 119.0453
+          },
+          "2.0s": {
+            "cca": 88.3475,
+            "fbcca": 110.3356,
+            "etrca_lobo": 103.7854
+          }
+        }
+      },
+      {
+        "sub_idx": 16,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 18.083333333333332,
+        "age_tsv": 18.0,
+        "size_bytes": 79705155,
+        "sha256": "960b5e1de2a9aa03b9087d24c0440930e58b1bd89b3fc6398ddf9ee601233bbd",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 5.2424,
+        "suppl_narrow_snr_db": 4.9477,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 7.2663,
+          "max_abs_uv": 164.3359
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 22.5,
+            "fbcca": 25.625,
+            "etrca_lobo": 50.625
+          },
+          "1.0s": {
+            "cca": 60.0,
+            "fbcca": 56.25,
+            "etrca_lobo": 78.125
+          },
+          "1.5s": {
+            "cca": 72.5,
+            "fbcca": 80.625,
+            "etrca_lobo": 86.25
+          },
+          "2.0s": {
+            "cca": 83.125,
+            "fbcca": 85.625,
+            "etrca_lobo": 89.375
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 27.3929,
+            "fbcca": 34.1925,
+            "etrca_lobo": 102.7424
+          },
+          "1.0s": {
+            "cca": 89.4727,
+            "fbcca": 80.8346,
+            "etrca_lobo": 136.3147
+          },
+          "1.5s": {
+            "cca": 90.5968,
+            "fbcca": 107.6589,
+            "etrca_lobo": 120.5259
+          },
+          "2.0s": {
+            "cca": 90.6043,
+            "fbcca": 95.2362,
+            "etrca_lobo": 102.5245
+          }
+        }
+      },
+      {
+        "sub_idx": 17,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 26.833333333333332,
+        "age_tsv": 27.0,
+        "size_bytes": 79584356,
+        "sha256": "d89ae3c548d1e857848ea089229e09f45c40d0348bcd559c455b850e1947557f",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 1.0527,
+        "suppl_narrow_snr_db": 2.2342,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 8.4646,
+          "max_abs_uv": 437.9057
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 3.125,
+            "fbcca": 9.375,
+            "etrca_lobo": 18.75
+          },
+          "1.0s": {
+            "cca": 7.5,
+            "fbcca": 25.625,
+            "etrca_lobo": 25.0
+          },
+          "1.5s": {
+            "cca": 9.375,
+            "fbcca": 38.125,
+            "etrca_lobo": 35.0
+          },
+          "2.0s": {
+            "cca": 17.5,
+            "fbcca": 56.25,
+            "etrca_lobo": 45.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.0643,
+            "fbcca": 4.9901,
+            "etrca_lobo": 19.8796
+          },
+          "1.0s": {
+            "cca": 1.9448,
+            "fbcca": 22.795,
+            "etrca_lobo": 21.8639
+          },
+          "1.5s": {
+            "cca": 2.495,
+            "fbcca": 32.78,
+            "etrca_lobo": 28.5705
+          },
+          "2.0s": {
+            "cca": 7.0189,
+            "fbcca": 48.5008,
+            "etrca_lobo": 34.8845
+          }
+        }
+      },
+      {
+        "sub_idx": 18,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 27.5,
+        "age_tsv": 28.0,
+        "size_bytes": 79686978,
+        "sha256": "2a5f91100cfab11d4effe751fc8939c63d88186ad4d009d137356d79ee9a6b06",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 11.4474,
+        "suppl_narrow_snr_db": 10.0669,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.41,
+          "max_abs_uv": 178.8943
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 43.125,
+            "fbcca": 47.5,
+            "etrca_lobo": 90.625
+          },
+          "1.0s": {
+            "cca": 88.125,
+            "fbcca": 93.75,
+            "etrca_lobo": 98.125
+          },
+          "1.5s": {
+            "cca": 99.375,
+            "fbcca": 98.125,
+            "etrca_lobo": 98.125
+          },
+          "2.0s": {
+            "cca": 99.375,
+            "fbcca": 99.375,
+            "etrca_lobo": 98.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 79.7722,
+            "fbcca": 92.9338,
+            "etrca_lobo": 262.6534
+          },
+          "1.0s": {
+            "cca": 166.7412,
+            "fbcca": 186.172,
+            "etrca_lobo": 203.5385
+          },
+          "1.5s": {
+            "cca": 157.0243,
+            "fbcca": 152.6539,
+            "etrca_lobo": 152.6539
+          },
+          "2.0s": {
+            "cca": 125.6194,
+            "fbcca": 125.6194,
+            "etrca_lobo": 122.1231
+          }
+        }
+      },
+      {
+        "sub_idx": 19,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 21.5,
+        "age_tsv": 22.0,
+        "size_bytes": 79696931,
+        "sha256": "9ca47b0e18c5e16315d65ce966a1c3e2333537163501a4c0678abda74036a837",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 8.6081,
+        "suppl_narrow_snr_db": 7.9049,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 6.6932,
+          "max_abs_uv": 406.4031
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 18.75,
+            "fbcca": 20.0,
+            "etrca_lobo": 88.125
+          },
+          "1.0s": {
+            "cca": 47.5,
+            "fbcca": 60.625,
+            "etrca_lobo": 94.375
+          },
+          "1.5s": {
+            "cca": 65.0,
+            "fbcca": 83.125,
+            "etrca_lobo": 96.875
+          },
+          "2.0s": {
+            "cca": 73.75,
+            "fbcca": 88.75,
+            "etrca_lobo": 96.875
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 19.8796,
+            "fbcca": 22.3007,
+            "etrca_lobo": 250.1118
+          },
+          "1.0s": {
+            "cca": 61.9558,
+            "fbcca": 90.945,
+            "etrca_lobo": 188.49
+          },
+          "1.5s": {
+            "cca": 76.1391,
+            "fbcca": 113.2554,
+            "etrca_lobo": 148.6841
+          },
+          "2.0s": {
+            "cca": 74.4963,
+            "fbcca": 101.2778,
+            "etrca_lobo": 118.9473
+          }
+        }
+      },
+      {
+        "sub_idx": 20,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 22.916666666666664,
+        "age_tsv": 23.0,
+        "size_bytes": 79503619,
+        "sha256": "339e9f5705f106f4d9575d393d8f2126025bc14418015f7b5d8bcb92a2f15f94",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 2.7795,
+        "suppl_narrow_snr_db": 1.0879,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 7.4008,
+          "max_abs_uv": 161.0148
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 5.0,
+            "fbcca": 8.75,
+            "etrca_lobo": 51.875
+          },
+          "1.0s": {
+            "cca": 13.75,
+            "fbcca": 31.25,
+            "etrca_lobo": 75.0
+          },
+          "1.5s": {
+            "cca": 31.25,
+            "fbcca": 50.0,
+            "etrca_lobo": 81.25
+          },
+          "2.0s": {
+            "cca": 42.5,
+            "fbcca": 65.0,
+            "etrca_lobo": 85.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.8639,
+            "fbcca": 4.2557,
+            "etrca_lobo": 106.7606
+          },
+          "1.0s": {
+            "cca": 7.4246,
+            "fbcca": 31.687,
+            "etrca_lobo": 127.572
+          },
+          "1.5s": {
+            "cca": 23.7653,
+            "fbcca": 50.3768,
+            "etrca_lobo": 109.0411
+          },
+          "2.0s": {
+            "cca": 31.1787,
+            "fbcca": 60.9113,
+            "etrca_lobo": 95.2362
+          }
+        }
+      },
+      {
+        "sub_idx": 21,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": true,
+        "age_mat": 10.166666666666668,
+        "age_tsv": 10.0,
+        "size_bytes": 79683032,
+        "sha256": "da3fd2752fbc59655a0b222d27c8ded1f3b732edbbcab58f233ae012c21ef92c",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.6983,
+        "suppl_narrow_snr_db": 3.5265,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.3566,
+          "max_abs_uv": 117.3293
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 17.5,
+            "fbcca": 37.5,
+            "etrca_lobo": 76.875
+          },
+          "1.0s": {
+            "cca": 45.0,
+            "fbcca": 70.0,
+            "etrca_lobo": 89.375
+          },
+          "1.5s": {
+            "cca": 67.5,
+            "fbcca": 92.5,
+            "etrca_lobo": 90.625
+          },
+          "2.0s": {
+            "cca": 81.875,
+            "fbcca": 93.75,
+            "etrca_lobo": 90.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 17.5473,
+            "fbcca": 63.8471,
+            "etrca_lobo": 199.1697
+          },
+          "1.0s": {
+            "cca": 56.8873,
+            "fbcca": 114.2007,
+            "etrca_lobo": 170.8742
+          },
+          "1.5s": {
+            "cca": 80.8331,
+            "fbcca": 136.2363,
+            "etrca_lobo": 131.3267
+          },
+          "2.0s": {
+            "cca": 88.3475,
+            "fbcca": 111.7032,
+            "etrca_lobo": 105.0614
+          }
+        }
+      },
+      {
+        "sub_idx": 22,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 22.666666666666664,
+        "age_tsv": 23.0,
+        "size_bytes": 79593136,
+        "sha256": "5c42ed1d64471f6d2e28390b3e40089e5ad7fac106d39837260fa7e82aa4df2f",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.4665,
+        "suppl_narrow_snr_db": 5.1292,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.9314,
+          "max_abs_uv": 254.9421
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 13.75,
+            "fbcca": 20.625,
+            "etrca_lobo": 74.375
+          },
+          "1.0s": {
+            "cca": 38.75,
+            "fbcca": 64.375,
+            "etrca_lobo": 88.125
+          },
+          "1.5s": {
+            "cca": 72.5,
+            "fbcca": 84.375,
+            "etrca_lobo": 92.5
+          },
+          "2.0s": {
+            "cca": 86.875,
+            "fbcca": 90.625,
+            "etrca_lobo": 94.375
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 11.1369,
+            "fbcca": 23.5432,
+            "etrca_lobo": 188.7905
+          },
+          "1.0s": {
+            "cca": 44.8581,
+            "fbcca": 99.9791,
+            "etrca_lobo": 166.7412
+          },
+          "1.5s": {
+            "cca": 90.5968,
+            "fbcca": 116.1246,
+            "etrca_lobo": 136.2363
+          },
+          "2.0s": {
+            "cca": 97.6167,
+            "fbcca": 105.0614,
+            "etrca_lobo": 113.094
+          }
+        }
+      },
+      {
+        "sub_idx": 23,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 20.25,
+        "age_tsv": 20.0,
+        "size_bytes": 79670784,
+        "sha256": "9cfdc6d39b2e7166d79d28b185f26cb190d9e4ede4dfb603d97e1faf180b4bfd",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 10.6976,
+        "suppl_narrow_snr_db": 10.0652,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 3.8289,
+          "max_abs_uv": 101.3025
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 27.5,
+            "fbcca": 40.625,
+            "etrca_lobo": 96.25
+          },
+          "1.0s": {
+            "cca": 81.25,
+            "fbcca": 93.75,
+            "etrca_lobo": 98.75
+          },
+          "1.5s": {
+            "cca": 98.125,
+            "fbcca": 99.375,
+            "etrca_lobo": 99.375
+          },
+          "2.0s": {
+            "cca": 100.0,
+            "fbcca": 100.0,
+            "etrca_lobo": 99.375
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 38.4878,
+            "fbcca": 72.5539,
+            "etrca_lobo": 293.5809
+          },
+          "1.0s": {
+            "cca": 145.3881,
+            "fbcca": 186.172,
+            "etrca_lobo": 206.3566
+          },
+          "1.5s": {
+            "cca": 152.6539,
+            "fbcca": 157.0243,
+            "etrca_lobo": 157.0243
+          },
+          "2.0s": {
+            "cca": 127.7263,
+            "fbcca": 127.7263,
+            "etrca_lobo": 125.6194
+          }
+        }
+      },
+      {
+        "sub_idx": 24,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 43.0,
+        "age_tsv": 43.0,
+        "size_bytes": 79568955,
+        "sha256": "e8129ac9846dc8b24ef993cd2a0711a69c8bc9cdb99b5807b5799372db97aeef",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.5533,
+        "suppl_narrow_snr_db": 5.2418,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 10.8212,
+          "max_abs_uv": 847.4638
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 13.75,
+            "fbcca": 20.0,
+            "etrca_lobo": 66.25
+          },
+          "1.0s": {
+            "cca": 48.125,
+            "fbcca": 62.5,
+            "etrca_lobo": 83.75
+          },
+          "1.5s": {
+            "cca": 73.125,
+            "fbcca": 78.75,
+            "etrca_lobo": 86.25
+          },
+          "2.0s": {
+            "cca": 81.875,
+            "fbcca": 88.125,
+            "etrca_lobo": 88.75
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 11.1369,
+            "fbcca": 22.3007,
+            "etrca_lobo": 156.9419
+          },
+          "1.0s": {
+            "cca": 63.2456,
+            "fbcca": 95.4187,
+            "etrca_lobo": 152.9117
+          },
+          "1.5s": {
+            "cca": 91.8543,
+            "fbcca": 103.5764,
+            "etrca_lobo": 120.5259
+          },
+          "2.0s": {
+            "cca": 88.3475,
+            "fbcca": 100.0447,
+            "etrca_lobo": 101.2778
+          }
+        }
+      },
+      {
+        "sub_idx": 25,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 20.5,
+        "age_tsv": 20.0,
+        "size_bytes": 79665351,
+        "sha256": "0dd88b0410e65e1dac72c8e3daf6f49390ee452f330f69915076d70264d65b95",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 7.659,
+        "suppl_narrow_snr_db": 8.6443,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 19984,
+          "global_std_uv": 82.073,
+          "max_abs_uv": 2020.2411
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 23.75,
+            "fbcca": 33.125,
+            "etrca_lobo": 69.375
+          },
+          "1.0s": {
+            "cca": 63.75,
+            "fbcca": 70.625,
+            "etrca_lobo": 85.0
+          },
+          "1.5s": {
+            "cca": 80.625,
+            "fbcca": 82.5,
+            "etrca_lobo": 89.375
+          },
+          "2.0s": {
+            "cca": 83.125,
+            "fbcca": 81.875,
+            "etrca_lobo": 91.875
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 30.057,
+            "fbcca": 52.267,
+            "etrca_lobo": 168.8686
+          },
+          "1.0s": {
+            "cca": 98.4492,
+            "fbcca": 115.833,
+            "etrca_lobo": 156.7711
+          },
+          "1.5s": {
+            "cca": 107.6589,
+            "fbcca": 111.839,
+            "etrca_lobo": 128.1556
+          },
+          "2.0s": {
+            "cca": 90.6043,
+            "fbcca": 88.3475,
+            "etrca_lobo": 107.6621
+          }
+        }
+      },
+      {
+        "sub_idx": 26,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 21.416666666666664,
+        "age_tsv": 21.0,
+        "size_bytes": 79695914,
+        "sha256": "81665cb7334962c2a7ef202ac41debc8f4acb578284189c44e6d345f93a142c1",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.2855,
+        "suppl_narrow_snr_db": 3.786,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.8778,
+          "max_abs_uv": 248.1851
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 5.0,
+            "fbcca": 10.625,
+            "etrca_lobo": 21.25
+          },
+          "1.0s": {
+            "cca": 19.375,
+            "fbcca": 35.0,
+            "etrca_lobo": 35.625
+          },
+          "1.5s": {
+            "cca": 38.125,
+            "fbcca": 58.75,
+            "etrca_lobo": 42.5
+          },
+          "2.0s": {
+            "cca": 52.5,
+            "fbcca": 74.375,
+            "etrca_lobo": 48.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.8639,
+            "fbcca": 6.576,
+            "etrca_lobo": 24.8064
+          },
+          "1.0s": {
+            "cca": 14.0529,
+            "fbcca": 38.0939,
+            "etrca_lobo": 39.197
+          },
+          "1.5s": {
+            "cca": 32.78,
+            "fbcca": 64.9172,
+            "etrca_lobo": 38.9734
+          },
+          "2.0s": {
+            "cca": 43.516,
+            "fbcca": 75.5162,
+            "etrca_lobo": 37.9474
+          }
+        }
+      },
+      {
+        "sub_idx": 27,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 30.25,
+        "age_tsv": 30.0,
+        "size_bytes": 79643108,
+        "sha256": "e5b5f231ce1803c03af88d8f9f08a45d81ab16c57c2ba24e6162c14d82cd611d",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.6394,
+        "suppl_narrow_snr_db": 4.8126,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.6574,
+          "max_abs_uv": 249.4035
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 7.5,
+            "fbcca": 19.375,
+            "etrca_lobo": 67.5
+          },
+          "1.0s": {
+            "cca": 30.0,
+            "fbcca": 61.25,
+            "etrca_lobo": 85.0
+          },
+          "1.5s": {
+            "cca": 46.25,
+            "fbcca": 84.375,
+            "etrca_lobo": 85.0
+          },
+          "2.0s": {
+            "cca": 67.5,
+            "fbcca": 88.125,
+            "etrca_lobo": 88.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 2.9172,
+            "fbcca": 21.0793,
+            "etrca_lobo": 161.6662
+          },
+          "1.0s": {
+            "cca": 29.6342,
+            "fbcca": 92.4267,
+            "etrca_lobo": 156.7711
+          },
+          "1.5s": {
+            "cca": 44.5526,
+            "fbcca": 116.1246,
+            "etrca_lobo": 117.5783
+          },
+          "2.0s": {
+            "cca": 64.6665,
+            "fbcca": 100.0447,
+            "etrca_lobo": 100.0447
+          }
+        }
+      },
+      {
+        "sub_idx": 28,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": true,
+        "age_mat": 10.5,
+        "age_tsv": 10.0,
+        "size_bytes": 79228909,
+        "sha256": "ab55b57f5531ee39c4fd8331a434ca3203ed23a024ae7c58e4a7b4b06cacc317",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 10.5685,
+        "suppl_narrow_snr_db": 7.4591,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 539,
+          "global_std_uv": 22.1798,
+          "max_abs_uv": 1861.3628
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 18.125,
+            "fbcca": 30.0,
+            "etrca_lobo": 68.125
+          },
+          "1.0s": {
+            "cca": 48.125,
+            "fbcca": 71.25,
+            "etrca_lobo": 88.125
+          },
+          "1.5s": {
+            "cca": 72.5,
+            "fbcca": 88.75,
+            "etrca_lobo": 93.75
+          },
+          "2.0s": {
+            "cca": 85.0,
+            "fbcca": 93.75,
+            "etrca_lobo": 96.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 18.7021,
+            "fbcca": 44.4513,
+            "etrca_lobo": 164.0514
+          },
+          "1.0s": {
+            "cca": 63.2456,
+            "fbcca": 117.4762,
+            "etrca_lobo": 166.7412
+          },
+          "1.5s": {
+            "cca": 90.5968,
+            "fbcca": 126.5973,
+            "etrca_lobo": 139.629
+          },
+          "2.0s": {
+            "cca": 94.0627,
+            "fbcca": 111.7032,
+            "etrca_lobo": 117.4324
+          }
+        }
+      },
+      {
+        "sub_idx": 29,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 21.666666666666664,
+        "age_tsv": 22.0,
+        "size_bytes": 79603346,
+        "sha256": "e52b4d378a9ff1d38fb154e440067c9ae6403cd366aaa82324988a2b33402702",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 5.3211,
+        "suppl_narrow_snr_db": 5.806,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 6.0572,
+          "max_abs_uv": 166.9934
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 9.375,
+            "fbcca": 20.625,
+            "etrca_lobo": 61.875
+          },
+          "1.0s": {
+            "cca": 40.0,
+            "fbcca": 61.25,
+            "etrca_lobo": 86.875
+          },
+          "1.5s": {
+            "cca": 77.5,
+            "fbcca": 86.875,
+            "etrca_lobo": 91.875
+          },
+          "2.0s": {
+            "cca": 87.5,
+            "fbcca": 91.875,
+            "etrca_lobo": 93.75
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 4.9901,
+            "fbcca": 23.5432,
+            "etrca_lobo": 140.8769
+          },
+          "1.0s": {
+            "cca": 47.1894,
+            "fbcca": 92.4267,
+            "etrca_lobo": 162.6945
+          },
+          "1.5s": {
+            "cca": 100.9056,
+            "fbcca": 122.0209,
+            "etrca_lobo": 134.5776
+          },
+          "2.0s": {
+            "cca": 98.8245,
+            "fbcca": 107.6621,
+            "etrca_lobo": 111.7032
+          }
+        }
+      },
+      {
+        "sub_idx": 30,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 22.25,
+        "age_tsv": 22.0,
+        "size_bytes": 79534950,
+        "sha256": "4294a97dbef09f80f0f0065bdca9685af2655b16901ef0a3627148a94ba4f48b",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 6.012,
+        "suppl_narrow_snr_db": 7.2295,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 7.1129,
+          "max_abs_uv": 302.3936
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 26.875,
+            "fbcca": 33.75,
+            "etrca_lobo": 81.25
+          },
+          "1.0s": {
+            "cca": 61.875,
+            "fbcca": 63.75,
+            "etrca_lobo": 95.0
+          },
+          "1.5s": {
+            "cca": 86.25,
+            "fbcca": 81.875,
+            "etrca_lobo": 97.5
+          },
+          "2.0s": {
+            "cca": 90.0,
+            "fbcca": 91.875,
+            "etrca_lobo": 99.375
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 37.0387,
+            "fbcca": 53.8766,
+            "etrca_lobo": 218.0822
+          },
+          "1.0s": {
+            "cca": 93.9179,
+            "fbcca": 98.4492,
+            "etrca_lobo": 190.8504
+          },
+          "1.5s": {
+            "cca": 120.5259,
+            "fbcca": 110.4343,
+            "etrca_lobo": 150.634
+          },
+          "2.0s": {
+            "cca": 103.7854,
+            "fbcca": 107.6621,
+            "etrca_lobo": 125.6194
+          }
+        }
+      },
+      {
+        "sub_idx": 31,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 24.083333333333332,
+        "age_tsv": 24.0,
+        "size_bytes": 79680907,
+        "sha256": "990ffdf675688fe84e1357a3f9fabc84848bfb3c556cd7fd9bfda0559e49dffa",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.2004,
+        "suppl_narrow_snr_db": 3.3866,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 3.8903,
+          "max_abs_uv": 322.1773
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 3.75,
+            "fbcca": 8.125,
+            "etrca_lobo": 40.625
+          },
+          "1.0s": {
+            "cca": 12.5,
+            "fbcca": 28.75,
+            "etrca_lobo": 60.0
+          },
+          "1.5s": {
+            "cca": 20.625,
+            "fbcca": 46.875,
+            "etrca_lobo": 71.875
+          },
+          "2.0s": {
+            "cca": 27.5,
+            "fbcca": 63.75,
+            "etrca_lobo": 75.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.2411,
+            "fbcca": 3.5638,
+            "etrca_lobo": 72.5539
+          },
+          "1.0s": {
+            "cca": 6.1455,
+            "fbcca": 27.6244,
+            "etrca_lobo": 89.4727
+          },
+          "1.5s": {
+            "cca": 11.7716,
+            "fbcca": 45.5063,
+            "etrca_lobo": 89.3478
+          },
+          "2.0s": {
+            "cca": 15.3951,
+            "fbcca": 59.0695,
+            "etrca_lobo": 77.5774
+          }
+        }
+      },
+      {
+        "sub_idx": 32,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 22.5,
+        "age_tsv": 22.0,
+        "size_bytes": 79727082,
+        "sha256": "db74abae279346ceecddb5378962a60179e5710b00c537abf3d061d2fd25570d",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": -0.1203,
+        "suppl_narrow_snr_db": 0.4142,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.5997,
+          "max_abs_uv": 151.3136
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 6.875,
+            "fbcca": 12.5,
+            "etrca_lobo": 24.375
+          },
+          "1.0s": {
+            "cca": 15.625,
+            "fbcca": 24.375,
+            "etrca_lobo": 44.375
+          },
+          "1.5s": {
+            "cca": 28.75,
+            "fbcca": 48.75,
+            "etrca_lobo": 56.875
+          },
+          "2.0s": {
+            "cca": 39.375,
+            "fbcca": 67.5,
+            "etrca_lobo": 66.875
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 2.3193,
+            "fbcca": 9.2182,
+            "etrca_lobo": 31.4173
+          },
+          "1.0s": {
+            "cca": 9.4843,
+            "fbcca": 20.9449,
+            "etrca_lobo": 55.6429
+          },
+          "1.5s": {
+            "cca": 20.7183,
+            "fbcca": 48.4083,
+            "etrca_lobo": 61.6884
+          },
+          "2.0s": {
+            "cca": 27.6114,
+            "fbcca": 64.6665,
+            "etrca_lobo": 63.7186
+          }
+        }
+      },
+      {
+        "sub_idx": 33,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 21.916666666666664,
+        "age_tsv": 22.0,
+        "size_bytes": 79676980,
+        "sha256": "563403f6751c9bcdb57acd19b10368bb19564d6e4049dc7ac6c0d43a79b53b82",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 0.8036,
+        "suppl_narrow_snr_db": 0.4731,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.2113,
+          "max_abs_uv": 117.6363
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 2.5,
+            "fbcca": 8.75,
+            "etrca_lobo": 40.625
+          },
+          "1.0s": {
+            "cca": 10.625,
+            "fbcca": 23.125,
+            "etrca_lobo": 58.75
+          },
+          "1.5s": {
+            "cca": 26.25,
+            "fbcca": 41.875,
+            "etrca_lobo": 68.75
+          },
+          "2.0s": {
+            "cca": 42.5,
+            "fbcca": 62.5,
+            "etrca_lobo": 80.0
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.0,
+            "fbcca": 4.2557,
+            "etrca_lobo": 72.5539
+          },
+          "1.0s": {
+            "cca": 4.384,
+            "fbcca": 19.1436,
+            "etrca_lobo": 86.5562
+          },
+          "1.5s": {
+            "cca": 17.8035,
+            "fbcca": 38.0676,
+            "etrca_lobo": 83.2261
+          },
+          "2.0s": {
+            "cca": 31.1787,
+            "fbcca": 57.2512,
+            "etrca_lobo": 85.0301
+          }
+        }
+      },
+      {
+        "sub_idx": 34,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 28.166666666666664,
+        "age_tsv": 28.0,
+        "size_bytes": 79663194,
+        "sha256": "ece6db206c8d2352a7cf1ca2b9fc15573f621f86accdd1ef3a66a081964c4b8b",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.6033,
+        "suppl_narrow_snr_db": 3.6373,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.3704,
+          "max_abs_uv": 118.9614
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 11.25,
+            "fbcca": 19.375,
+            "etrca_lobo": 78.75
+          },
+          "1.0s": {
+            "cca": 36.25,
+            "fbcca": 66.875,
+            "etrca_lobo": 91.25
+          },
+          "1.5s": {
+            "cca": 62.5,
+            "fbcca": 87.5,
+            "etrca_lobo": 93.75
+          },
+          "2.0s": {
+            "cca": 66.25,
+            "fbcca": 88.75,
+            "etrca_lobo": 96.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 7.4234,
+            "fbcca": 21.0793,
+            "etrca_lobo": 207.1527
+          },
+          "1.0s": {
+            "cca": 40.3098,
+            "fbcca": 106.1976,
+            "etrca_lobo": 177.2554
+          },
+          "1.5s": {
+            "cca": 71.564,
+            "fbcca": 123.5307,
+            "etrca_lobo": 139.629
+          },
+          "2.0s": {
+            "cca": 62.7768,
+            "fbcca": 101.2778,
+            "etrca_lobo": 117.4324
+          }
+        }
+      },
+      {
+        "sub_idx": 35,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 48.91666666666667,
+        "age_tsv": 49.0,
+        "size_bytes": 79471370,
+        "sha256": "cca08412f27fc3c28df0f9ffe25de95ff52df2f75f50f1aef42a342ee0a4d622",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 2.6859,
+        "suppl_narrow_snr_db": 1.7026,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 8.4853,
+          "max_abs_uv": 222.0664
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 8.125,
+            "fbcca": 22.5,
+            "etrca_lobo": 81.25
+          },
+          "1.0s": {
+            "cca": 28.75,
+            "fbcca": 57.5,
+            "etrca_lobo": 94.375
+          },
+          "1.5s": {
+            "cca": 43.75,
+            "fbcca": 87.5,
+            "etrca_lobo": 96.25
+          },
+          "2.0s": {
+            "cca": 60.0,
+            "fbcca": 95.0,
+            "etrca_lobo": 96.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 3.5638,
+            "fbcca": 27.3929,
+            "etrca_lobo": 218.0822
+          },
+          "1.0s": {
+            "cca": 27.6244,
+            "fbcca": 83.677,
+            "etrca_lobo": 188.49
+          },
+          "1.5s": {
+            "cca": 40.8057,
+            "fbcca": 123.5307,
+            "etrca_lobo": 146.7905
+          },
+          "2.0s": {
+            "cca": 53.6836,
+            "fbcca": 114.5103,
+            "etrca_lobo": 117.4324
+          }
+        }
+      },
+      {
+        "sub_idx": 36,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 26.25,
+        "age_tsv": 26.0,
+        "size_bytes": 79668618,
+        "sha256": "afd2fd7d10fe4c21d9f8bc196d52cb506aa33399c85476b5ecb90926f7ef9438",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 5.9344,
+        "suppl_narrow_snr_db": 5.6846,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 3.5164,
+          "max_abs_uv": 244.4971
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 13.75,
+            "fbcca": 21.875,
+            "etrca_lobo": 79.375
+          },
+          "1.0s": {
+            "cca": 54.375,
+            "fbcca": 71.25,
+            "etrca_lobo": 89.375
+          },
+          "1.5s": {
+            "cca": 80.625,
+            "fbcca": 91.875,
+            "etrca_lobo": 91.25
+          },
+          "2.0s": {
+            "cca": 91.25,
+            "fbcca": 95.0,
+            "etrca_lobo": 94.375
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 11.1369,
+            "fbcca": 26.0897,
+            "etrca_lobo": 209.8536
+          },
+          "1.0s": {
+            "cca": 76.6397,
+            "fbcca": 117.4762,
+            "etrca_lobo": 170.8742
+          },
+          "1.5s": {
+            "cca": 107.6589,
+            "fbcca": 134.5776,
+            "etrca_lobo": 132.9416
+          },
+          "2.0s": {
+            "cca": 106.3533,
+            "fbcca": 114.5103,
+            "etrca_lobo": 113.094
+          }
+        }
+      },
+      {
+        "sub_idx": 37,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 19.583333333333332,
+        "age_tsv": 20.0,
+        "size_bytes": 79643646,
+        "sha256": "f83f5b1ee644374bbe1414b2298df9c24c76cc4522640607a9bfc0c79dda8749",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 7.977,
+        "suppl_narrow_snr_db": 4.5005,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.589,
+          "max_abs_uv": 257.1838
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 26.875,
+            "fbcca": 32.5,
+            "etrca_lobo": 80.625
+          },
+          "1.0s": {
+            "cca": 75.0,
+            "fbcca": 85.0,
+            "etrca_lobo": 93.75
+          },
+          "1.5s": {
+            "cca": 93.75,
+            "fbcca": 97.5,
+            "etrca_lobo": 95.0
+          },
+          "2.0s": {
+            "cca": 98.75,
+            "fbcca": 98.75,
+            "etrca_lobo": 96.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 37.0387,
+            "fbcca": 50.6727,
+            "etrca_lobo": 215.3178
+          },
+          "1.0s": {
+            "cca": 127.572,
+            "fbcca": 156.7711,
+            "etrca_lobo": 186.172
+          },
+          "1.5s": {
+            "cca": 139.629,
+            "fbcca": 150.634,
+            "etrca_lobo": 143.1378
+          },
+          "2.0s": {
+            "cca": 123.814,
+            "fbcca": 123.814,
+            "etrca_lobo": 117.4324
+          }
+        }
+      },
+      {
+        "sub_idx": 38,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 23.0,
+        "age_tsv": 23.0,
+        "size_bytes": 79626379,
+        "sha256": "d908836dd0bf633080edeb6d4e34b9b8919bfc06a425fbd1fd6cf3c90e437a0a",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.4686,
+        "suppl_narrow_snr_db": 3.0286,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.8911,
+          "max_abs_uv": 128.332
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 8.75,
+            "fbcca": 7.5,
+            "etrca_lobo": 10.625
+          },
+          "1.0s": {
+            "cca": 23.125,
+            "fbcca": 30.0,
+            "etrca_lobo": 41.875
+          },
+          "1.5s": {
+            "cca": 39.375,
+            "fbcca": 54.375,
+            "etrca_lobo": 69.375
+          },
+          "2.0s": {
+            "cca": 58.125,
+            "fbcca": 69.375,
+            "etrca_lobo": 88.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 4.2557,
+            "fbcca": 2.9172,
+            "etrca_lobo": 6.576
+          },
+          "1.0s": {
+            "cca": 19.1436,
+            "fbcca": 29.6342,
+            "etrca_lobo": 50.7568
+          },
+          "1.5s": {
+            "cca": 34.5143,
+            "fbcca": 57.4798,
+            "etrca_lobo": 84.4343
+          },
+          "2.0s": {
+            "cca": 51.0672,
+            "fbcca": 67.5474,
+            "etrca_lobo": 100.0447
+          }
+        }
+      },
+      {
+        "sub_idx": 39,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": true,
+        "age_mat": 16.166666666666664,
+        "age_tsv": 16.0,
+        "size_bytes": 79654190,
+        "sha256": "40ad408c6b16ff6d76ea3a0fed91bf3ca6942cf0621640b83fb341ae9642e6c6",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.7487,
+        "suppl_narrow_snr_db": 3.7346,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.5175,
+          "max_abs_uv": 306.066
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 10.0,
+            "fbcca": 10.0,
+            "etrca_lobo": 48.125
+          },
+          "1.0s": {
+            "cca": 40.625,
+            "fbcca": 50.625,
+            "etrca_lobo": 74.375
+          },
+          "1.5s": {
+            "cca": 60.0,
+            "fbcca": 72.5,
+            "etrca_lobo": 81.25
+          },
+          "2.0s": {
+            "cca": 72.5,
+            "fbcca": 81.875,
+            "etrca_lobo": 84.375
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 5.7642,
+            "fbcca": 5.7642,
+            "etrca_lobo": 94.8684
+          },
+          "1.0s": {
+            "cca": 48.3692,
+            "fbcca": 68.4949,
+            "etrca_lobo": 125.8604
+          },
+          "1.5s": {
+            "cca": 67.1045,
+            "fbcca": 90.5968,
+            "etrca_lobo": 109.0411
+          },
+          "2.0s": {
+            "cca": 72.4775,
+            "fbcca": 88.3475,
+            "etrca_lobo": 92.8997
+          }
+        }
+      },
+      {
+        "sub_idx": 40,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 27.5,
+        "age_tsv": 28.0,
+        "size_bytes": 79643078,
+        "sha256": "819aafdbfcd7596efb4e72a098e8c83572ef90663ebeae2cdc2927ddfdf68048",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.304,
+        "suppl_narrow_snr_db": 2.6692,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 10.6693,
+          "max_abs_uv": 501.8634
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 11.875,
+            "fbcca": 20.0,
+            "etrca_lobo": 68.125
+          },
+          "1.0s": {
+            "cca": 35.625,
+            "fbcca": 53.75,
+            "etrca_lobo": 81.875
+          },
+          "1.5s": {
+            "cca": 55.0,
+            "fbcca": 78.75,
+            "etrca_lobo": 87.5
+          },
+          "2.0s": {
+            "cca": 68.75,
+            "fbcca": 87.5,
+            "etrca_lobo": 93.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 8.3046,
+            "fbcca": 22.3007,
+            "etrca_lobo": 164.0514
+          },
+          "1.0s": {
+            "cca": 39.197,
+            "fbcca": 75.2596,
+            "etrca_lobo": 147.2458
+          },
+          "1.5s": {
+            "cca": 58.5217,
+            "fbcca": 103.5764,
+            "etrca_lobo": 123.5307
+          },
+          "2.0s": {
+            "cca": 66.5808,
+            "fbcca": 98.8245,
+            "etrca_lobo": 110.3356
+          }
+        }
+      },
+      {
+        "sub_idx": 41,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 31.083333333333332,
+        "age_tsv": 31.0,
+        "size_bytes": 79671335,
+        "sha256": "4b475c560de5a85e07535b7771e544c3e5468c7953f911b5f43e991b7917bd78",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": -0.5791,
+        "suppl_narrow_snr_db": 0.3151,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 3.6875,
+          "max_abs_uv": 147.1997
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 3.75,
+            "fbcca": 5.0,
+            "etrca_lobo": 32.5
+          },
+          "1.0s": {
+            "cca": 8.125,
+            "fbcca": 12.5,
+            "etrca_lobo": 48.125
+          },
+          "1.5s": {
+            "cca": 6.875,
+            "fbcca": 24.375,
+            "etrca_lobo": 61.875
+          },
+          "2.0s": {
+            "cca": 14.375,
+            "fbcca": 37.5,
+            "etrca_lobo": 73.75
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.2411,
+            "fbcca": 0.8639,
+            "etrca_lobo": 50.6727
+          },
+          "1.0s": {
+            "cca": 2.3759,
+            "fbcca": 6.1455,
+            "etrca_lobo": 63.2456
+          },
+          "1.5s": {
+            "cca": 1.1597,
+            "fbcca": 15.7087,
+            "etrca_lobo": 70.4385
+          },
+          "2.0s": {
+            "cca": 4.8558,
+            "fbcca": 25.5388,
+            "etrca_lobo": 74.4963
+          }
+        }
+      },
+      {
+        "sub_idx": 42,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 64.08333333333333,
+        "age_tsv": 64.0,
+        "size_bytes": 79704393,
+        "sha256": "2fbb72e2734671664ace596f76db9f59180742e461187dbf73ef1a9ad5ac9ee4",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 8.7318,
+        "suppl_narrow_snr_db": 8.7752,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 8,
+          "global_std_uv": 12.0055,
+          "max_abs_uv": 1978.5268
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 23.125,
+            "fbcca": 33.125,
+            "etrca_lobo": 70.0
+          },
+          "1.0s": {
+            "cca": 68.125,
+            "fbcca": 75.625,
+            "etrca_lobo": 76.25
+          },
+          "1.5s": {
+            "cca": 86.875,
+            "fbcca": 88.75,
+            "etrca_lobo": 83.125
+          },
+          "2.0s": {
+            "cca": 91.875,
+            "fbcca": 91.25,
+            "etrca_lobo": 86.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 28.7155,
+            "fbcca": 52.267,
+            "etrca_lobo": 171.301
+          },
+          "1.0s": {
+            "cca": 109.3676,
+            "fbcca": 129.2956,
+            "etrca_lobo": 131.0315
+          },
+          "1.5s": {
+            "cca": 122.0209,
+            "fbcca": 126.5973,
+            "etrca_lobo": 113.2554
+          },
+          "2.0s": {
+            "cca": 107.6621,
+            "fbcca": 106.3533,
+            "etrca_lobo": 96.4208
+          }
+        }
+      },
+      {
+        "sub_idx": 43,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 20.25,
+        "age_tsv": 20.0,
+        "size_bytes": 79655488,
+        "sha256": "20def3a56e967db0b19c1d93c4c3d691fb93a15be1bb65d3cdf8a019e090e9d8",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 2.535,
+        "suppl_narrow_snr_db": 1.7237,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.3619,
+          "max_abs_uv": 196.9959
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 13.75,
+            "fbcca": 16.875,
+            "etrca_lobo": 43.125
+          },
+          "1.0s": {
+            "cca": 30.0,
+            "fbcca": 47.5,
+            "etrca_lobo": 58.75
+          },
+          "1.5s": {
+            "cca": 61.875,
+            "fbcca": 73.125,
+            "etrca_lobo": 70.625
+          },
+          "2.0s": {
+            "cca": 71.875,
+            "fbcca": 76.875,
+            "etrca_lobo": 72.5
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 11.1369,
+            "fbcca": 16.416,
+            "etrca_lobo": 79.7722
+          },
+          "1.0s": {
+            "cca": 29.6342,
+            "fbcca": 61.9558,
+            "etrca_lobo": 86.5562
+          },
+          "1.5s": {
+            "cca": 70.4385,
+            "fbcca": 91.8543,
+            "etrca_lobo": 86.8747
+          },
+          "2.0s": {
+            "cca": 71.4782,
+            "fbcca": 79.6679,
+            "etrca_lobo": 72.4775
+          }
+        }
+      },
+      {
+        "sub_idx": 44,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 19.666666666666664,
+        "age_tsv": 20.0,
+        "size_bytes": 79678206,
+        "sha256": "cd2177e499fa32d937df807e394d34ee17f78f42f9b0d19961338b85a6ea2be8",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 2.7304,
+        "suppl_narrow_snr_db": 4.2541,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.7465,
+          "max_abs_uv": 260.0263
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 5.625,
+            "fbcca": 10.0,
+            "etrca_lobo": 23.75
+          },
+          "1.0s": {
+            "cca": 16.25,
+            "fbcca": 33.75,
+            "etrca_lobo": 37.5
+          },
+          "1.5s": {
+            "cca": 26.875,
+            "fbcca": 43.75,
+            "etrca_lobo": 48.125
+          },
+          "2.0s": {
+            "cca": 36.875,
+            "fbcca": 53.75,
+            "etrca_lobo": 58.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 1.2873,
+            "fbcca": 5.7642,
+            "etrca_lobo": 30.057
+          },
+          "1.0s": {
+            "cca": 10.2059,
+            "fbcca": 35.9177,
+            "etrca_lobo": 42.5647
+          },
+          "1.5s": {
+            "cca": 18.5194,
+            "fbcca": 40.8057,
+            "etrca_lobo": 47.4342
+          },
+          "2.0s": {
+            "cca": 24.8595,
+            "fbcca": 45.1558,
+            "etrca_lobo": 51.0672
+          }
+        }
+      },
+      {
+        "sub_idx": 45,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 20.583333333333332,
+        "age_tsv": 21.0,
+        "size_bytes": 79693025,
+        "sha256": "ff27c1f512234ccdc24165de4bdf645e1252da20812e594cac8b597e653efa03",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 1.2574,
+        "suppl_narrow_snr_db": 0.6267,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.642,
+          "max_abs_uv": 117.3836
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 7.5,
+            "fbcca": 10.625,
+            "etrca_lobo": 55.0
+          },
+          "1.0s": {
+            "cca": 20.625,
+            "fbcca": 39.375,
+            "etrca_lobo": 71.875
+          },
+          "1.5s": {
+            "cca": 37.5,
+            "fbcca": 69.375,
+            "etrca_lobo": 88.125
+          },
+          "2.0s": {
+            "cca": 53.125,
+            "fbcca": 82.5,
+            "etrca_lobo": 92.5
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 2.9172,
+            "fbcca": 6.576,
+            "etrca_lobo": 117.0434
+          },
+          "1.0s": {
+            "cca": 15.6955,
+            "fbcca": 46.019,
+            "etrca_lobo": 119.1304
+          },
+          "1.5s": {
+            "cca": 31.9235,
+            "fbcca": 84.4343,
+            "etrca_lobo": 125.0559
+          },
+          "2.0s": {
+            "cca": 44.3332,
+            "fbcca": 89.4712,
+            "etrca_lobo": 108.9891
+          }
+        }
+      },
+      {
+        "sub_idx": 46,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 23.916666666666664,
+        "age_tsv": 24.0,
+        "size_bytes": 79693051,
+        "sha256": "cae1f8d8925ff1609e8be023e5174cbb6c8d92a3d743a3616869bf2f83bf99e5",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 1.2048,
+        "suppl_narrow_snr_db": 2.8687,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.5414,
+          "max_abs_uv": 133.0166
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 2.5,
+            "fbcca": 9.375,
+            "etrca_lobo": 51.875
+          },
+          "1.0s": {
+            "cca": 11.875,
+            "fbcca": 40.0,
+            "etrca_lobo": 80.625
+          },
+          "1.5s": {
+            "cca": 34.375,
+            "fbcca": 61.875,
+            "etrca_lobo": 86.875
+          },
+          "2.0s": {
+            "cca": 48.75,
+            "fbcca": 76.875,
+            "etrca_lobo": 91.875
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.0,
+            "fbcca": 4.9901,
+            "etrca_lobo": 106.7606
+          },
+          "1.0s": {
+            "cca": 5.5364,
+            "fbcca": 47.1894,
+            "etrca_lobo": 143.5452
+          },
+          "1.5s": {
+            "cca": 27.7506,
+            "fbcca": 70.4385,
+            "etrca_lobo": 122.0209
+          },
+          "2.0s": {
+            "cca": 38.7266,
+            "fbcca": 79.6679,
+            "etrca_lobo": 107.6621
+          }
+        }
+      },
+      {
+        "sub_idx": 47,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 21.666666666666664,
+        "age_tsv": 22.0,
+        "size_bytes": 79610983,
+        "sha256": "e245805ba0216bc7146e19a4d010c7f50ee169603bb503b6705626ac82e975dd",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.0674,
+        "suppl_narrow_snr_db": 3.5837,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.4985,
+          "max_abs_uv": 131.6161
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 6.875,
+            "fbcca": 8.75,
+            "etrca_lobo": 25.625
+          },
+          "1.0s": {
+            "cca": 13.125,
+            "fbcca": 26.875,
+            "etrca_lobo": 42.5
+          },
+          "1.5s": {
+            "cca": 31.875,
+            "fbcca": 46.25,
+            "etrca_lobo": 61.25
+          },
+          "2.0s": {
+            "cca": 46.875,
+            "fbcca": 58.75,
+            "etrca_lobo": 73.75
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 2.3193,
+            "fbcca": 4.2557,
+            "etrca_lobo": 34.1925
+          },
+          "1.0s": {
+            "cca": 6.7751,
+            "fbcca": 24.6925,
+            "etrca_lobo": 51.9645
+          },
+          "1.5s": {
+            "cca": 24.5469,
+            "fbcca": 44.5526,
+            "etrca_lobo": 69.32
+          },
+          "2.0s": {
+            "cca": 36.4051,
+            "fbcca": 51.9337,
+            "etrca_lobo": 74.4963
+          }
+        }
+      },
+      {
+        "sub_idx": 48,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 23.5,
+        "age_tsv": 24.0,
+        "size_bytes": 79671062,
+        "sha256": "9ead9a4923a0991602f87bc457e52a447ebd91fce24b0c0b16b5fe1b55b345ce",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.4061,
+        "suppl_narrow_snr_db": 7.0657,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 3.4726,
+          "max_abs_uv": 192.3027
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 15.0,
+            "fbcca": 27.5,
+            "etrca_lobo": 83.125
+          },
+          "1.0s": {
+            "cca": 52.5,
+            "fbcca": 73.75,
+            "etrca_lobo": 93.125
+          },
+          "1.5s": {
+            "cca": 81.875,
+            "fbcca": 91.25,
+            "etrca_lobo": 96.25
+          },
+          "2.0s": {
+            "cca": 95.625,
+            "fbcca": 97.5,
+            "etrca_lobo": 96.875
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 13.1698,
+            "fbcca": 38.4878,
+            "etrca_lobo": 226.5107
+          },
+          "1.0s": {
+            "cca": 72.5266,
+            "fbcca": 124.1606,
+            "etrca_lobo": 183.8926
+          },
+          "1.5s": {
+            "cca": 110.4343,
+            "fbcca": 132.9416,
+            "etrca_lobo": 146.7905
+          },
+          "2.0s": {
+            "cca": 115.9551,
+            "fbcca": 120.5072,
+            "etrca_lobo": 118.9473
+          }
+        }
+      },
+      {
+        "sub_idx": 49,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 23.5,
+        "age_tsv": 24.0,
+        "size_bytes": 79680667,
+        "sha256": "76f215c2825ca077808c22313dcdb9da01812ecf4830e2c4acd3c8e088316985",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 6.3433,
+        "suppl_narrow_snr_db": 8.1307,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.5286,
+          "max_abs_uv": 228.1845
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 35.0,
+            "fbcca": 46.25,
+            "etrca_lobo": 80.0
+          },
+          "1.0s": {
+            "cca": 78.125,
+            "fbcca": 91.875,
+            "etrca_lobo": 93.125
+          },
+          "1.5s": {
+            "cca": 93.125,
+            "fbcca": 98.125,
+            "etrca_lobo": 93.75
+          },
+          "2.0s": {
+            "cca": 96.875,
+            "fbcca": 99.375,
+            "etrca_lobo": 95.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 57.1409,
+            "fbcca": 89.1051,
+            "etrca_lobo": 212.5752
+          },
+          "1.0s": {
+            "cca": 136.3147,
+            "fbcca": 179.4368,
+            "etrca_lobo": 183.8926
+          },
+          "1.5s": {
+            "cca": 137.9195,
+            "fbcca": 152.6539,
+            "etrca_lobo": 139.629
+          },
+          "2.0s": {
+            "cca": 118.9473,
+            "fbcca": 125.6194,
+            "etrca_lobo": 115.9551
+          }
+        }
+      },
+      {
+        "sub_idx": 50,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 24.25,
+        "age_tsv": 24.0,
+        "size_bytes": 79617621,
+        "sha256": "13aee14ccb17403ecac982d3506b5175525bba85d0cb33c107346ed136ef5297",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.2884,
+        "suppl_narrow_snr_db": 3.7284,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 6.2859,
+          "max_abs_uv": 118.8977
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 7.5,
+            "fbcca": 23.75,
+            "etrca_lobo": 58.125
+          },
+          "1.0s": {
+            "cca": 17.5,
+            "fbcca": 43.75,
+            "etrca_lobo": 70.0
+          },
+          "1.5s": {
+            "cca": 28.125,
+            "fbcca": 63.125,
+            "etrca_lobo": 71.875
+          },
+          "2.0s": {
+            "cca": 36.25,
+            "fbcca": 70.0,
+            "etrca_lobo": 73.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 2.9172,
+            "fbcca": 30.057,
+            "etrca_lobo": 127.6679
+          },
+          "1.0s": {
+            "cca": 11.6982,
+            "fbcca": 54.4076,
+            "etrca_lobo": 114.2007
+          },
+          "1.5s": {
+            "cca": 19.9769,
+            "fbcca": 72.6969,
+            "etrca_lobo": 89.3478
+          },
+          "2.0s": {
+            "cca": 24.1859,
+            "fbcca": 68.5204,
+            "etrca_lobo": 73.4835
+          }
+        }
+      },
+      {
+        "sub_idx": 51,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 22.5,
+        "age_tsv": 22.0,
+        "size_bytes": 79674645,
+        "sha256": "b2dad34b20f4c41a9469db23e9351314ca13d9754c7d7a76c7ba57d87410d89d",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 6.8411,
+        "suppl_narrow_snr_db": 7.8682,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.583,
+          "max_abs_uv": 217.9344
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 8.75,
+            "fbcca": 19.375,
+            "etrca_lobo": 50.625
+          },
+          "1.0s": {
+            "cca": 36.875,
+            "fbcca": 53.75,
+            "etrca_lobo": 72.5
+          },
+          "1.5s": {
+            "cca": 62.5,
+            "fbcca": 72.5,
+            "etrca_lobo": 83.75
+          },
+          "2.0s": {
+            "cca": 77.5,
+            "fbcca": 85.625,
+            "etrca_lobo": 91.875
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 4.2557,
+            "fbcca": 21.0793,
+            "etrca_lobo": 102.7424
+          },
+          "1.0s": {
+            "cca": 41.4324,
+            "fbcca": 75.2596,
+            "etrca_lobo": 120.7958
+          },
+          "1.5s": {
+            "cca": 71.564,
+            "fbcca": 90.5968,
+            "etrca_lobo": 114.6838
+          },
+          "2.0s": {
+            "cca": 80.7245,
+            "fbcca": 95.2362,
+            "etrca_lobo": 107.6621
+          }
+        }
+      },
+      {
+        "sub_idx": 52,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 27.0,
+        "age_tsv": 27.0,
+        "size_bytes": 79701269,
+        "sha256": "f7edb217ec59551e0b51638cdd3675792a53de5732ff6c608de332e5d459a10c",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 0.9945,
+        "suppl_narrow_snr_db": 2.4574,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.21,
+          "max_abs_uv": 147.3346
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 13.75,
+            "fbcca": 26.25,
+            "etrca_lobo": 77.5
+          },
+          "1.0s": {
+            "cca": 51.875,
+            "fbcca": 79.375,
+            "etrca_lobo": 90.625
+          },
+          "1.5s": {
+            "cca": 73.75,
+            "fbcca": 91.875,
+            "etrca_lobo": 93.125
+          },
+          "2.0s": {
+            "cca": 88.125,
+            "fbcca": 96.25,
+            "etrca_lobo": 96.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 11.1369,
+            "fbcca": 35.6069,
+            "etrca_lobo": 201.8112
+          },
+          "1.0s": {
+            "cca": 71.1737,
+            "fbcca": 139.9024,
+            "etrca_lobo": 175.1023
+          },
+          "1.5s": {
+            "cca": 93.1204,
+            "fbcca": 134.5776,
+            "etrca_lobo": 137.9195
+          },
+          "2.0s": {
+            "cca": 100.0447,
+            "fbcca": 117.4324,
+            "etrca_lobo": 117.4324
+          }
+        }
+      },
+      {
+        "sub_idx": 53,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 24.583333333333332,
+        "age_tsv": 25.0,
+        "size_bytes": 79650551,
+        "sha256": "dcdeaeaf66df0f406e9fcb965fddffa65ebfadf69b5893029f51f9395de9b5d6",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": -0.0813,
+        "suppl_narrow_snr_db": 0.6875,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.7734,
+          "max_abs_uv": 318.3134
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 8.125,
+            "fbcca": 25.625,
+            "etrca_lobo": 71.875
+          },
+          "1.0s": {
+            "cca": 12.5,
+            "fbcca": 49.375,
+            "etrca_lobo": 79.375
+          },
+          "1.5s": {
+            "cca": 23.125,
+            "fbcca": 68.75,
+            "etrca_lobo": 79.375
+          },
+          "2.0s": {
+            "cca": 28.75,
+            "fbcca": 67.5,
+            "etrca_lobo": 85.0
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 3.5638,
+            "fbcca": 34.1925,
+            "etrca_lobo": 178.6956
+          },
+          "1.0s": {
+            "cca": 6.1455,
+            "fbcca": 65.8522,
+            "etrca_lobo": 139.9024
+          },
+          "1.5s": {
+            "cca": 14.3577,
+            "fbcca": 83.2261,
+            "etrca_lobo": 104.9268
+          },
+          "2.0s": {
+            "cca": 16.5746,
+            "fbcca": 64.6665,
+            "etrca_lobo": 94.0627
+          }
+        }
+      },
+      {
+        "sub_idx": 54,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 19.25,
+        "age_tsv": 19.0,
+        "size_bytes": 79652870,
+        "sha256": "3503f988a1e56a43ac04fed9111d15e094a6e96fd380085acdbb8895376bdb2e",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 2.7822,
+        "suppl_narrow_snr_db": 1.3376,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.0433,
+          "max_abs_uv": 107.946
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 5.625,
+            "fbcca": 11.25,
+            "etrca_lobo": 53.75
+          },
+          "1.0s": {
+            "cca": 39.375,
+            "fbcca": 36.875,
+            "etrca_lobo": 78.75
+          },
+          "1.5s": {
+            "cca": 63.125,
+            "fbcca": 65.0,
+            "etrca_lobo": 88.125
+          },
+          "2.0s": {
+            "cca": 80.0,
+            "fbcca": 84.375,
+            "etrca_lobo": 91.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 1.2873,
+            "fbcca": 7.4234,
+            "etrca_lobo": 112.8895
+          },
+          "1.0s": {
+            "cca": 46.019,
+            "fbcca": 41.4324,
+            "etrca_lobo": 138.1018
+          },
+          "1.5s": {
+            "cca": 72.6969,
+            "fbcca": 76.1391,
+            "etrca_lobo": 125.0559
+          },
+          "2.0s": {
+            "cca": 85.0301,
+            "fbcca": 92.8997,
+            "etrca_lobo": 106.3533
+          }
+        }
+      },
+      {
+        "sub_idx": 55,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 24.25,
+        "age_tsv": 24.0,
+        "size_bytes": 79620842,
+        "sha256": "2d00cefcf9253b95ce986079a03fc2e9cc8501c1da2e94b67b62c03e77a08490",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 2.537,
+        "suppl_narrow_snr_db": 2.2644,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 6.3394,
+          "max_abs_uv": 202.8884
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 3.75,
+            "fbcca": 7.5,
+            "etrca_lobo": 26.25
+          },
+          "1.0s": {
+            "cca": 11.875,
+            "fbcca": 18.75,
+            "etrca_lobo": 41.25
+          },
+          "1.5s": {
+            "cca": 20.0,
+            "fbcca": 31.25,
+            "etrca_lobo": 53.125
+          },
+          "2.0s": {
+            "cca": 24.375,
+            "fbcca": 43.125,
+            "etrca_lobo": 56.25
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.2411,
+            "fbcca": 2.9172,
+            "etrca_lobo": 35.6069
+          },
+          "1.0s": {
+            "cca": 5.5364,
+            "fbcca": 13.2531,
+            "etrca_lobo": 49.5584
+          },
+          "1.5s": {
+            "cca": 11.1503,
+            "fbcca": 23.7653,
+            "etrca_lobo": 55.4165
+          },
+          "2.0s": {
+            "cca": 12.5669,
+            "fbcca": 31.9089,
+            "etrca_lobo": 48.5008
+          }
+        }
+      },
+      {
+        "sub_idx": 56,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 28.416666666666664,
+        "age_tsv": 28.0,
+        "size_bytes": 79686614,
+        "sha256": "e082a4a56e873cb7f9cee5a903416933e5eec308fa210ba50ac525dc9b0d6bd7",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 9.6047,
+        "suppl_narrow_snr_db": 7.6623,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 947,
+          "global_std_uv": 20.3846,
+          "max_abs_uv": 2040.2208
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 20.0,
+            "fbcca": 25.625,
+            "etrca_lobo": 43.75
+          },
+          "1.0s": {
+            "cca": 71.25,
+            "fbcca": 74.375,
+            "etrca_lobo": 63.125
+          },
+          "1.5s": {
+            "cca": 88.125,
+            "fbcca": 90.625,
+            "etrca_lobo": 66.25
+          },
+          "2.0s": {
+            "cca": 93.75,
+            "fbcca": 94.375,
+            "etrca_lobo": 80.0
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 22.3007,
+            "fbcca": 34.1925,
+            "etrca_lobo": 81.6114
+          },
+          "1.0s": {
+            "cca": 117.4762,
+            "fbcca": 125.8604,
+            "etrca_lobo": 96.9291
+          },
+          "1.5s": {
+            "cca": 125.0559,
+            "fbcca": 131.3267,
+            "etrca_lobo": 78.471
+          },
+          "2.0s": {
+            "cca": 111.7032,
+            "fbcca": 113.094,
+            "etrca_lobo": 85.0301
+          }
+        }
+      },
+      {
+        "sub_idx": 57,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": true,
+        "age_mat": 16.583333333333332,
+        "age_tsv": 17.0,
+        "size_bytes": 79651333,
+        "sha256": "a6aea54e76bff59d9f5149dc1f43defb5ae620f3b3489ac543c1e96574515804",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 9.6775,
+        "suppl_narrow_snr_db": 5.6144,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.9622,
+          "max_abs_uv": 639.6743
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 21.25,
+            "fbcca": 28.125,
+            "etrca_lobo": 83.75
+          },
+          "1.0s": {
+            "cca": 69.375,
+            "fbcca": 78.75,
+            "etrca_lobo": 91.875
+          },
+          "1.5s": {
+            "cca": 88.75,
+            "fbcca": 93.125,
+            "etrca_lobo": 95.625
+          },
+          "2.0s": {
+            "cca": 95.625,
+            "fbcca": 96.25,
+            "etrca_lobo": 95.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 24.8064,
+            "fbcca": 39.9538,
+            "etrca_lobo": 229.3676
+          },
+          "1.0s": {
+            "cca": 112.5791,
+            "fbcca": 138.1018,
+            "etrca_lobo": 179.4368
+          },
+          "1.5s": {
+            "cca": 126.5973,
+            "fbcca": 137.9195,
+            "etrca_lobo": 144.9439
+          },
+          "2.0s": {
+            "cca": 115.9551,
+            "fbcca": 117.4324,
+            "etrca_lobo": 115.9551
+          }
+        }
+      },
+      {
+        "sub_idx": 58,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 46.0,
+        "age_tsv": 46.0,
+        "size_bytes": 79666515,
+        "sha256": "d914ef0d50296f9bba431e3e688775ef7bd3fce75111dd0ed3ac157606612145",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 4.2557,
+        "suppl_narrow_snr_db": 2.8466,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 8.1693,
+          "max_abs_uv": 816.8871
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 16.875,
+            "fbcca": 30.0,
+            "etrca_lobo": 76.25
+          },
+          "1.0s": {
+            "cca": 51.875,
+            "fbcca": 62.5,
+            "etrca_lobo": 86.875
+          },
+          "1.5s": {
+            "cca": 71.875,
+            "fbcca": 85.0,
+            "etrca_lobo": 93.125
+          },
+          "2.0s": {
+            "cca": 86.25,
+            "fbcca": 91.25,
+            "etrca_lobo": 95.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 16.416,
+            "fbcca": 44.4513,
+            "etrca_lobo": 196.5472
+          },
+          "1.0s": {
+            "cca": 71.1737,
+            "fbcca": 95.4187,
+            "etrca_lobo": 162.6945
+          },
+          "1.5s": {
+            "cca": 89.3478,
+            "fbcca": 117.5783,
+            "etrca_lobo": 137.9195
+          },
+          "2.0s": {
+            "cca": 96.4208,
+            "fbcca": 106.3533,
+            "etrca_lobo": 115.9551
+          }
+        }
+      },
+      {
+        "sub_idx": 59,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 23.0,
+        "age_tsv": 23.0,
+        "size_bytes": 79696794,
+        "sha256": "0172898ce7fd87c76ad6c96d1eda0b21c9a2b0884f4a48a225cbf7a7a5b30bb5",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 0.4314,
+        "suppl_narrow_snr_db": 0.6041,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.7344,
+          "max_abs_uv": 135.8278
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 6.25,
+            "fbcca": 7.5,
+            "etrca_lobo": 12.5
+          },
+          "1.0s": {
+            "cca": 24.375,
+            "fbcca": 25.0,
+            "etrca_lobo": 44.375
+          },
+          "1.5s": {
+            "cca": 44.375,
+            "fbcca": 48.75,
+            "etrca_lobo": 52.5
+          },
+          "2.0s": {
+            "cca": 56.875,
+            "fbcca": 60.625,
+            "etrca_lobo": 60.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 1.7744,
+            "fbcca": 2.9172,
+            "etrca_lobo": 9.2182
+          },
+          "1.0s": {
+            "cca": 20.9449,
+            "fbcca": 21.8639,
+            "etrca_lobo": 55.6429
+          },
+          "1.5s": {
+            "cca": 41.7322,
+            "fbcca": 48.4083,
+            "etrca_lobo": 54.395
+          },
+          "2.0s": {
+            "cca": 49.3507,
+            "fbcca": 54.567,
+            "etrca_lobo": 54.567
+          }
+        }
+      },
+      {
+        "sub_idx": 60,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 27.583333333333332,
+        "age_tsv": 28.0,
+        "size_bytes": 79588839,
+        "sha256": "5d03a39720aec7d829951f9de862795e67b155ef6a81dfbdae85bdec9e146146",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.8642,
+        "suppl_narrow_snr_db": 4.8343,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 6.3002,
+          "max_abs_uv": 152.9177
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 10.0,
+            "fbcca": 28.75,
+            "etrca_lobo": 70.0
+          },
+          "1.0s": {
+            "cca": 25.625,
+            "fbcca": 51.25,
+            "etrca_lobo": 87.5
+          },
+          "1.5s": {
+            "cca": 53.125,
+            "fbcca": 77.5,
+            "etrca_lobo": 92.5
+          },
+          "2.0s": {
+            "cca": 65.625,
+            "fbcca": 86.25,
+            "etrca_lobo": 95.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 5.7642,
+            "fbcca": 41.4365,
+            "etrca_lobo": 171.301
+          },
+          "1.0s": {
+            "cca": 22.795,
+            "fbcca": 69.8298,
+            "etrca_lobo": 164.7075
+          },
+          "1.5s": {
+            "cca": 55.4165,
+            "fbcca": 100.9056,
+            "etrca_lobo": 136.2363
+          },
+          "2.0s": {
+            "cca": 61.841,
+            "fbcca": 96.4208,
+            "etrca_lobo": 115.9551
+          }
+        }
+      },
+      {
+        "sub_idx": 61,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 23.416666666666664,
+        "age_tsv": 23.0,
+        "size_bytes": 79661023,
+        "sha256": "ad9ee3ea72a1b8cb75e28bd5610c199e3c832b0eaf082ee3b59076d601696ecc",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 1.5038,
+        "suppl_narrow_snr_db": 2.3999,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.7871,
+          "max_abs_uv": 223.8101
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 5.0,
+            "fbcca": 5.0,
+            "etrca_lobo": 14.375
+          },
+          "1.0s": {
+            "cca": 6.25,
+            "fbcca": 11.25,
+            "etrca_lobo": 21.875
+          },
+          "1.5s": {
+            "cca": 14.375,
+            "fbcca": 28.125,
+            "etrca_lobo": 31.25
+          },
+          "2.0s": {
+            "cca": 25.625,
+            "fbcca": 38.125,
+            "etrca_lobo": 40.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 0.8639,
+            "fbcca": 0.8639,
+            "etrca_lobo": 12.1396
+          },
+          "1.0s": {
+            "cca": 1.1829,
+            "fbcca": 4.9489,
+            "etrca_lobo": 17.3932
+          },
+          "1.5s": {
+            "cca": 6.0698,
+            "fbcca": 19.9769,
+            "etrca_lobo": 23.7653
+          },
+          "2.0s": {
+            "cca": 13.677,
+            "fbcca": 26.224,
+            "etrca_lobo": 29.0215
+          }
+        }
+      },
+      {
+        "sub_idx": 62,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 23.583333333333332,
+        "age_tsv": 24.0,
+        "size_bytes": 79710121,
+        "sha256": "ec14d85b13638e48fe2e47b243e626baabf9f026e1822d22321dca4295482312",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 3.0599,
+        "suppl_narrow_snr_db": 3.5926,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 4.7606,
+          "max_abs_uv": 225.1137
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 24.375,
+            "fbcca": 29.375,
+            "etrca_lobo": 69.375
+          },
+          "1.0s": {
+            "cca": 51.25,
+            "fbcca": 55.0,
+            "etrca_lobo": 82.5
+          },
+          "1.5s": {
+            "cca": 72.5,
+            "fbcca": 72.5,
+            "etrca_lobo": 90.0
+          },
+          "2.0s": {
+            "cca": 85.0,
+            "fbcca": 80.625,
+            "etrca_lobo": 93.75
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 31.4173,
+            "fbcca": 42.9358,
+            "etrca_lobo": 168.8686
+          },
+          "1.0s": {
+            "cca": 69.8298,
+            "fbcca": 78.0289,
+            "etrca_lobo": 149.1187
+          },
+          "1.5s": {
+            "cca": 90.5968,
+            "fbcca": 90.5968,
+            "etrca_lobo": 129.7318
+          },
+          "2.0s": {
+            "cca": 94.0627,
+            "fbcca": 86.1271,
+            "etrca_lobo": 111.7032
+          }
+        }
+      },
+      {
+        "sub_idx": 63,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 27.25,
+        "age_tsv": 27.0,
+        "size_bytes": 79706596,
+        "sha256": "bbd39f011f11c7241635b8133bb9e67eae983fa5db3c436a87692409845f5719",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 5.4417,
+        "suppl_narrow_snr_db": 3.9218,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 9.0503,
+          "max_abs_uv": 313.793
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 18.125,
+            "fbcca": 35.0,
+            "etrca_lobo": 90.625
+          },
+          "1.0s": {
+            "cca": 61.25,
+            "fbcca": 85.625,
+            "etrca_lobo": 96.875
+          },
+          "1.5s": {
+            "cca": 84.375,
+            "fbcca": 94.375,
+            "etrca_lobo": 97.5
+          },
+          "2.0s": {
+            "cca": 86.875,
+            "fbcca": 97.5,
+            "etrca_lobo": 98.75
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 18.7021,
+            "fbcca": 57.1409,
+            "etrca_lobo": 262.6534
+          },
+          "1.0s": {
+            "cca": 92.4267,
+            "fbcca": 158.727,
+            "etrca_lobo": 198.2455
+          },
+          "1.5s": {
+            "cca": 116.1246,
+            "fbcca": 141.3675,
+            "etrca_lobo": 150.634
+          },
+          "2.0s": {
+            "cca": 97.6167,
+            "fbcca": 120.5072,
+            "etrca_lobo": 123.814
+          }
+        }
+      },
+      {
+        "sub_idx": 64,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 38.5,
+        "age_tsv": 38.0,
+        "size_bytes": 79598284,
+        "sha256": "9e0fe7ac64f57ad876292e7ff9471b1e136ea876791f35955cdc89d10abbb6fb",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 1.7458,
+        "suppl_narrow_snr_db": 1.8663,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 7.2955,
+          "max_abs_uv": 186.8848
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 8.125,
+            "fbcca": 15.625,
+            "etrca_lobo": 61.25
+          },
+          "1.0s": {
+            "cca": 16.875,
+            "fbcca": 52.5,
+            "etrca_lobo": 71.25
+          },
+          "1.5s": {
+            "cca": 20.0,
+            "fbcca": 69.375,
+            "etrca_lobo": 85.0
+          },
+          "2.0s": {
+            "cca": 26.25,
+            "fbcca": 78.125,
+            "etrca_lobo": 89.375
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 3.5638,
+            "fbcca": 14.2265,
+            "etrca_lobo": 138.64
+          },
+          "1.0s": {
+            "cca": 10.944,
+            "fbcca": 72.5266,
+            "etrca_lobo": 117.4762
+          },
+          "1.5s": {
+            "cca": 11.1503,
+            "fbcca": 84.4343,
+            "etrca_lobo": 117.5783
+          },
+          "2.0s": {
+            "cca": 14.2428,
+            "fbcca": 81.7888,
+            "etrca_lobo": 102.5245
+          }
+        }
+      },
+      {
+        "sub_idx": 65,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 24.583333333333332,
+        "age_tsv": 25.0,
+        "size_bytes": 79643146,
+        "sha256": "92e85a0fb4588a004acf02ab1060a8d7d7585d0c38d1d91930d50a2e7cc94456",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 1.9682,
+        "suppl_narrow_snr_db": 2.4429,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.0654,
+          "max_abs_uv": 251.9502
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 5.625,
+            "fbcca": 5.0,
+            "etrca_lobo": 18.75
+          },
+          "1.0s": {
+            "cca": 11.25,
+            "fbcca": 18.125,
+            "etrca_lobo": 26.25
+          },
+          "1.5s": {
+            "cca": 21.25,
+            "fbcca": 36.875,
+            "etrca_lobo": 36.875
+          },
+          "2.0s": {
+            "cca": 35.0,
+            "fbcca": 47.5,
+            "etrca_lobo": 45.0
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 1.2873,
+            "fbcca": 0.8639,
+            "etrca_lobo": 19.8796
+          },
+          "1.0s": {
+            "cca": 4.9489,
+            "fbcca": 12.468,
+            "etrca_lobo": 23.7379
+          },
+          "1.5s": {
+            "cca": 12.4032,
+            "fbcca": 31.0743,
+            "etrca_lobo": 31.0743
+          },
+          "2.0s": {
+            "cca": 22.8564,
+            "fbcca": 37.1735,
+            "etrca_lobo": 34.1324
+          }
+        }
+      },
+      {
+        "sub_idx": 66,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 20.083333333333332,
+        "age_tsv": 20.0,
+        "size_bytes": 79619007,
+        "sha256": "182a7e02369d85b1cfd7e3afce1e4060735e598c80744c643209481e6d8fd443",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 8.1063,
+        "suppl_narrow_snr_db": 6.1036,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 8.6912,
+          "max_abs_uv": 355.1085
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 23.75,
+            "fbcca": 46.25,
+            "etrca_lobo": 77.5
+          },
+          "1.0s": {
+            "cca": 57.5,
+            "fbcca": 84.375,
+            "etrca_lobo": 87.5
+          },
+          "1.5s": {
+            "cca": 77.5,
+            "fbcca": 90.0,
+            "etrca_lobo": 88.75
+          },
+          "2.0s": {
+            "cca": 87.5,
+            "fbcca": 90.0,
+            "etrca_lobo": 90.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 30.057,
+            "fbcca": 89.1051,
+            "etrca_lobo": 201.8112
+          },
+          "1.0s": {
+            "cca": 83.677,
+            "fbcca": 154.8329,
+            "etrca_lobo": 164.7075
+          },
+          "1.5s": {
+            "cca": 100.9056,
+            "fbcca": 129.7318,
+            "etrca_lobo": 126.5973
+          },
+          "2.0s": {
+            "cca": 98.8245,
+            "fbcca": 103.7854,
+            "etrca_lobo": 105.0614
+          }
+        }
+      },
+      {
+        "sub_idx": 67,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 27.5,
+        "age_tsv": 28.0,
+        "size_bytes": 79682401,
+        "sha256": "77d651498b07d0fb2eeac2d68933957235fe901d34e893737504cd88e9a112a0",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 7.4104,
+        "suppl_narrow_snr_db": 9.1028,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 6.3615,
+          "max_abs_uv": 270.9892
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 48.75,
+            "fbcca": 75.625,
+            "etrca_lobo": 88.125
+          },
+          "1.0s": {
+            "cca": 86.25,
+            "fbcca": 96.875,
+            "etrca_lobo": 95.625
+          },
+          "1.5s": {
+            "cca": 97.5,
+            "fbcca": 99.375,
+            "etrca_lobo": 95.625
+          },
+          "2.0s": {
+            "cca": 99.375,
+            "fbcca": 100.0,
+            "etrca_lobo": 95.625
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 96.8166,
+            "fbcca": 193.9434,
+            "etrca_lobo": 250.1118
+          },
+          "1.0s": {
+            "cca": 160.7013,
+            "fbcca": 198.2455,
+            "etrca_lobo": 193.2585
+          },
+          "1.5s": {
+            "cca": 150.634,
+            "fbcca": 157.0243,
+            "etrca_lobo": 144.9439
+          },
+          "2.0s": {
+            "cca": 125.6194,
+            "fbcca": 127.7263,
+            "etrca_lobo": 115.9551
+          }
+        }
+      },
+      {
+        "sub_idx": 68,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 25.416666666666664,
+        "age_tsv": 25.0,
+        "size_bytes": 79665530,
+        "sha256": "cea7769755b6d3a3b31db08c00b342cf53c50d54b940c3048892f99635de0e02",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 2.9077,
+        "suppl_narrow_snr_db": 5.7674,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.022,
+          "max_abs_uv": 102.8271
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 15.0,
+            "fbcca": 31.25,
+            "etrca_lobo": 80.625
+          },
+          "1.0s": {
+            "cca": 46.875,
+            "fbcca": 70.625,
+            "etrca_lobo": 93.125
+          },
+          "1.5s": {
+            "cca": 71.25,
+            "fbcca": 83.75,
+            "etrca_lobo": 92.5
+          },
+          "2.0s": {
+            "cca": 82.5,
+            "fbcca": 88.125,
+            "etrca_lobo": 93.125
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 13.1698,
+            "fbcca": 47.5306,
+            "etrca_lobo": 215.3178
+          },
+          "1.0s": {
+            "cca": 60.6751,
+            "fbcca": 115.833,
+            "etrca_lobo": 183.8926
+          },
+          "1.5s": {
+            "cca": 88.1072,
+            "fbcca": 114.6838,
+            "etrca_lobo": 136.2363
+          },
+          "2.0s": {
+            "cca": 89.4712,
+            "fbcca": 100.0447,
+            "etrca_lobo": 110.3356
+          }
+        }
+      },
+      {
+        "sub_idx": 69,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 21.916666666666664,
+        "age_tsv": 22.0,
+        "size_bytes": 79582035,
+        "sha256": "0892925a0e9e0b82a4a238bd9f5c47245e6684b084d776517a0e5ee3dc35ac5d",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": -0.3542,
+        "suppl_narrow_snr_db": 0.4188,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 5.5662,
+          "max_abs_uv": 142.3947
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 17.5,
+            "fbcca": 21.875,
+            "etrca_lobo": 65.0
+          },
+          "1.0s": {
+            "cca": 25.0,
+            "fbcca": 56.875,
+            "etrca_lobo": 83.75
+          },
+          "1.5s": {
+            "cca": 36.25,
+            "fbcca": 77.5,
+            "etrca_lobo": 92.5
+          },
+          "2.0s": {
+            "cca": 43.125,
+            "fbcca": 90.0,
+            "etrca_lobo": 95.0
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 17.5473,
+            "fbcca": 26.0897,
+            "etrca_lobo": 152.2782
+          },
+          "1.0s": {
+            "cca": 21.8639,
+            "fbcca": 82.2512,
+            "etrca_lobo": 152.9117
+          },
+          "1.5s": {
+            "cca": 30.2324,
+            "fbcca": 100.9056,
+            "etrca_lobo": 136.2363
+          },
+          "2.0s": {
+            "cca": 31.9089,
+            "fbcca": 103.7854,
+            "etrca_lobo": 114.5103
+          }
+        }
+      },
+      {
+        "sub_idx": 70,
+        "protocol_group": "S16_S70_3s",
+        "is_minor_under_18": false,
+        "age_mat": 30.0,
+        "age_tsv": 30.0,
+        "size_bytes": 79634813,
+        "sha256": "bffcafac36b2843dbf7b39fc5d0b74725d4246478591b6f46657bf13eadfe5ec",
+        "eeg_shape": [
+          64,
+          1000,
+          4,
+          40
+        ],
+        "srate_hz": 250.0,
+        "n_channels": 64,
+        "peripheral_channels_count": 0,
+        "empirical_oz_snr_db": 6.4938,
+        "suppl_narrow_snr_db": 6.2172,
+        "phases_corrigendum_check": "CORRECTED_2022_CORRIGENDUM",
+        "qc": {
+          "nan_count": 0,
+          "inf_count": 0,
+          "flatline_channels": 0,
+          "clipping_points_gt_1000uV": 0,
+          "global_std_uv": 9.1257,
+          "max_abs_uv": 249.4993
+        },
+        "acc_pct": {
+          "0.5s": {
+            "cca": 18.125,
+            "fbcca": 29.375,
+            "etrca_lobo": 85.0
+          },
+          "1.0s": {
+            "cca": 53.125,
+            "fbcca": 72.5,
+            "etrca_lobo": 88.125
+          },
+          "1.5s": {
+            "cca": 78.125,
+            "fbcca": 85.0,
+            "etrca_lobo": 90.0
+          },
+          "2.0s": {
+            "cca": 84.375,
+            "fbcca": 83.75,
+            "etrca_lobo": 92.5
+          }
+        },
+        "itr_bpm": {
+          "0.5s": {
+            "cca": 18.7021,
+            "fbcca": 42.9358,
+            "etrca_lobo": 235.1566
+          },
+          "1.0s": {
+            "cca": 73.8886,
+            "fbcca": 120.7958,
+            "etrca_lobo": 166.7412
+          },
+          "1.5s": {
+            "cca": 102.236,
+            "fbcca": 117.5783,
+            "etrca_lobo": 129.7318
+          },
+          "2.0s": {
+            "cca": 92.8997,
+            "fbcca": 91.747,
+            "etrca_lobo": 108.9891
+          }
+        }
+      }
+    ],
+    "elapsed_s": 552.9
+  },
+  "sha256": "deded9e9ce87605b7b4cd60d4057d370de6074cc0c20700bca70661fb2700ceb"
+}
