@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "sha256": "39a9c50cbdefb1be9209559e3a5b04fdebffa612ed31df4add8e48309691d2e2",
+  "sha256": "e300a35acee9d628b25b97b5c026e19446cdf0af1f320d35a6a5a5ad6cb2dc7d",
   "payload": {
     "source_proof_sha256": {
       "ssvep_pareto_all88.json": "048dc13fe8641c59aea3394c8ec0856e754ca9f4ad0f170ef2535a5c50fd0a89",
@@ -10,20 +10,20 @@
     },
     "figures": {
       "fig1_award_ssvep_pareto_and_latency.pdf": {
-        "size_bytes": 46178,
-        "sha256": "a7195f01bc7af694760e9df96b8d76b6239d066e1a844f133659a31cff399c1d"
+        "size_bytes": 46395,
+        "sha256": "35d07289b18c7b6441bfe034358538de8fe0ebe2a239f00b9da1564542091abd"
       },
       "fig1_award_ssvep_pareto_and_latency.png": {
-        "size_bytes": 208387,
-        "sha256": "2cfcf86b4f5cd0c58e1337a21202c81ae9831cac5c84181c694c45c9ece5a8fc"
+        "size_bytes": 212820,
+        "sha256": "dd3fb91d84ac346ec8b2133ee61fee92cc75e393b78d537a1f6caf2d6370ed6b"
       },
       "fig2_award_provenance_and_autonomic.pdf": {
-        "size_bytes": 41832,
-        "sha256": "ea5e35720f940d99ffa64f30717c9b1f7e61b04fef59d701b57256501b80f697"
+        "size_bytes": 41802,
+        "sha256": "58c63f4aeabb889b7eb8bb225dcf4ff7b2379488668213cf8b57033d25290084"
       },
       "fig2_award_provenance_and_autonomic.png": {
-        "size_bytes": 205526,
-        "sha256": "bb263c43c0a5ef2452306abf10eae903a1ed53f18f63db2339ee911d77bc6fc6"
+        "size_bytes": 205340,
+        "sha256": "fb7d3732f1451e17fcbc4ac00c89d5f300452c06e7983dbb9ac6f2912f4b5983"
       }
     }
   }

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "sha256": "34e1537c9133586fb7b5353abdd07b251ff4217b3430d50a5ed75f2b34ad65e8",
+  "payload": {
+    "secondary_window_comparisons": {
+      "0.5s": {
+        "fixed_itr_bpm": 134.936824,
+        "fixed_acc_pct": 57.303571,
+        "delta_itr_bpm": 23.66,
+        "delta_itr_pct": 17.53,
+        "delta_acc_pp": 22.7
+      },
+      "1.0s": {
+        "fixed_itr_bpm": 129.017167,
+        "fixed_acc_pct": 72.803571,
+        "delta_itr_bpm": 29.58,
+        "delta_itr_pct": 22.93,
+        "delta_acc_pp": 7.2
+      },
+      "1.5s": {
+        "fixed_itr_bpm": 109.542579,
+        "fixed_acc_pct": 79.303571,
+        "delta_itr_bpm": 49.05,
+        "delta_itr_pct": 44.78,
+        "delta_acc_pp": 0.7
+      },
+      "2.0s": {
+        "fixed_itr_bpm": 94.44385,
+        "fixed_acc_pct": 83.303571,
+        "delta_itr_bpm": 64.15,
+        "delta_itr_pct": 67.93,
+        "delta_acc_pp": -3.3
+      }
+    },
+    "provenance_real_vs_synthetic": {
+      "total_evaluations": 4907,
+      "total_tp": 1556,
+      "real_anomalies_discovered": 6,
+      "synthetic_fault_injections_tp": 1550,
+      "total_fp_all_class_b": 4
+    },
+    "decoding_montage": {
+      "n_channels_decoding": 9,
+      "n_bands": 5,
+      "srate_hz": 250.0,
+      "beta_channels_field": "verify_in_dynamic_ssvep.py"
+    },
+    "causal_realism_unrounded": {
+      "offline_1p5s_acc": 82.1875,
+      "causal_1p5s_acc": 79.303571,
+      "diff_pp_unrounded": 2.8839
+    }
+  }
+}

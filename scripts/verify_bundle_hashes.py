@@ -26,6 +26,7 @@ REQUIRED_PROOF_JSONS = (
     "proofs/provenance_gate_benchmark.json",
     "proofs/all50_causal_calibration.json",
     "proofs/sprint4b_facts.json",
+    "proofs/sprint5c_audit_fixes.json",
     "proofs/figures_manifest.json",
     "proofs/demo_manifest.json",
 )

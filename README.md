@@ -35,7 +35,7 @@ Department of Biomedicine, Neuroscience and Advanced Diagnostics (BiND), Univers
 | --- | --- |
 | `index.html`, `demo/bci_award_2027_causal_replay.html` | Byte-identical offline interactive causal SSVEP replay (served at GitHub Pages root) |
 | `src/vigilance_bci/` | `dynamic_ssvep.py` (incl. `IncrementalEnsembleTRCAState`), `causal_autonomic_calib.py`, `bci_provenance_gate.py` |
-| `proofs/` | 6 SHA-256-verified JSON proofs, `figures_manifest.json`, `demo_manifest.json`, `claims_manuscript.md`, sealed `fig1`/`fig2` PDFs |
+| `proofs/` | 7 SHA-256-verified JSON proofs, `figures_manifest.json`, `demo_manifest.json`, `claims_manuscript.md`, sealed `fig1`/`fig2` PDFs |
 | `tests/` | Standalone causality, incremental eTRCA parity, and provenance-gate tests |
 | `scripts/verify_bundle_hashes.py` | Zero-dependency stdlib SHA-256 integrity verifier |
 
