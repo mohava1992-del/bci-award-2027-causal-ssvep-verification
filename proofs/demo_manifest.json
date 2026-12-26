@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0",
-  "sha256": "b88921be60bd403197316babb44a3dff8d20f56c22b5e13e9fcd69cffcb4ac98",
+  "sha256": "56f6ed029c8f3d41907162ff579ebeb45e64961b9d55f6e78522ce5d1eba3401",
   "payload": {
-    "bundle_id": "BCI_AWARD_2027_SPRINT5_FINAL_DEMO_SUITE_4CEB226",
-    "submission_commit": "4ceb226",
+    "bundle_id": "BCI_AWARD_2027_SPRINT5C_FINAL_DEMO_SUITE_E3EE7BE",
+    "submission_commit": "e3ee7be",
     "video_specs": {
       "codec_name": "h264",
       "width": 1920,
@@ -15,12 +15,12 @@
     "voiceover_word_count": 231,
     "artifacts": {
       "real_replay_traces.json": {
-        "size_bytes": 118870,
-        "sha256": "31f7f876c1544813e5a2d57689643d2a60ab017feb7853385080c321e67dacba"
+        "size_bytes": 118926,
+        "sha256": "b552c3875f3343e748df08e3541b7c8f0f6f7bbbc271c22dfc03103633d041da"
       },
       "bci_award_2027_causal_replay.html": {
-        "size_bytes": 70214,
-        "sha256": "dfcb85103d00410350bd5052a37925a94a823dac1c3f1e53b7eaa3558fc05eb7"
+        "size_bytes": 70531,
+        "sha256": "062e553605dcbf639d13f9fc67faf1ea6b9a4e240e63759a4df37f6b68aff169"
       },
       "bci_award_2027_demo_2min_1080p_subtitled.mp4": {
         "size_bytes": 2778060,
